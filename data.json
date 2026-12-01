@@ -1,21 +1,21 @@
 {
  "index": {
-  "date": "2026-11-27",
-  "nifty": 25607.2,
-  "ema200": 24107.3,
-  "rsi10": 64.6,
-  "rsi3": 46.1,
+  "date": "2026-11-30",
+  "nifty": 26150.6,
+  "ema200": 24127.6,
+  "rsi10": 71.7,
+  "rsi3": 73.4,
   "trend_up": true,
-  "vix": 16.5,
-  "vix_med20": 15.9,
-  "banknifty": 63040.9,
-  "nifty_chg": -1.1,
+  "vix": 16.2,
+  "vix_med20": 16.1,
+  "banknifty": 64787.1,
+  "nifty_chg": 2.1,
   "s04_entry": false,
   "s04_near": false,
   "s04_exit_zone": true,
-  "distribution_days_25": 2
+  "distribution_days_25": 1
  },
- "updated": "01-Dec-2026 04:19 IST",
+ "updated": "02-Dec-2026 02:40 IST",
  "stocks": [
   {
    "sym": "ADANIENT",
@@ -1073,369 +1073,350 @@
  },
  "news": [
   {
-   "title": "Retail traders chase APL Apollo-Tata Steel swings with leverage",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/retail-traders-chase-apl-apollo-tata-steel-swings-with-leverage/articleshow/136288193.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [
-    "TATASTEEL"
-   ],
-   "pub": "Mon, 30 Nov 2026 14:16:04"
-  },
-  {
-   "title": "HUL Share Price Live Updates: HUL Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hul-stock-price-livestock-price-today-live-updates-30-nov-2026/liveblog/136285202.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [
-    "HINDUNILVR"
-   ],
-   "pub": "Mon, 30 Nov 2026 12:18:30"
-  },
-  {
-   "title": "Tech picks: Infosys, 360 One among 5 stocks to buy for up to 35% returns in short term",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-infosys-360-one-among-5-stocks-to-buy-for-up-to-35-returns-in-short-term/slideshow/136284447.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [
-    "INFY"
-   ],
-   "pub": "Mon, 30 Nov 2026 11:32:25"
-  },
-  {
-   "title": "Coal India Share Price Highlights: Coal India Ltd Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/coal-india-ltd-stock-price-today-live-30-nov-2026/liveblog/136282020.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [
-    "COALINDIA"
-   ],
-   "pub": "Mon, 30 Nov 2026 10:07:22"
-  },
-  {
-   "title": "ITC Share Price Live Updates: ITC Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/itc-share-price-live-30-nov-2026/liveblog/136282018.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [
-    "ITC"
-   ],
-   "pub": "Mon, 30 Nov 2026 10:07:14"
-  },
-  {
-   "title": "HDFC Bank Share Price Highlights: HDFC Bank Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hdfc-bank-stock-price-today-live-30-nov-2026/liveblog/136282014.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [
-    "HDFCBANK"
-   ],
-   "pub": "Mon, 30 Nov 2026 10:06:56"
-  },
-  {
-   "title": "TCS Share Price Highlights: TCS Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/tcs-stock-price-today-live-30-nov-2026/liveblog/136282009.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [
-    "TCS"
-   ],
-   "pub": "Mon, 30 Nov 2026 10:06:43"
-  },
-  {
-   "title": "Nestle India Share Price Highlights: Nestle India Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/nestle-india-share-price-today-live-updates-30-nov-2026/liveblog/136282008.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [
-    "NESTLEIND"
-   ],
-   "pub": "Mon, 30 Nov 2026 10:06:41"
-  },
-  {
-   "title": "Tata Steel Share Price Highlights: Tata Steel Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/tata-steel-stock-price-live-updates-30-nov-2026/liveblog/136281999.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [
-    "TATASTEEL"
-   ],
-   "pub": "Mon, 30 Nov 2026 10:06:30"
-  },
-  {
-   "title": "Tata Motors PV Share Price Highlights: Tata Motors PV Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/tata-motors-pv-share-price-live-updates-30-nov-2026/liveblog/136281998.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [
-    "TMPV"
-   ],
-   "pub": "Mon, 30 Nov 2026 10:06:27"
-  },
-  {
-   "title": "Grasim Inds Share Price Highlights: Grasim Inds. Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/grasim-inds-stock-price-today-live-30-nov-2026/liveblog/136281997.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [
-    "GRASIM"
-   ],
-   "pub": "Mon, 30 Nov 2026 10:06:26"
-  },
-  {
-   "title": "Maruti Suzuki Share Price Highlights: Maruti Suzuki Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/maruti-suzuki-stock-price-live-updates-30-nov-2026/liveblog/136281986.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [
-    "MARUTI"
-   ],
-   "pub": "Mon, 30 Nov 2026 10:06:13"
-  },
-  {
-   "title": "Bajaj Finance Share Price Highlights: Bajaj Finance Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/bajaj-finance-stock-price-live-updates-30-nov-2026/liveblog/136281985.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [
-    "BAJFINANCE"
-   ],
-   "pub": "Mon, 30 Nov 2026 10:06:13"
-  },
-  {
-   "title": "Cipla Share Price Highlights: Cipla Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/cipla-share-price-live-30-nov-2026/liveblog/136281971.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [
-    "CIPLA"
-   ],
-   "pub": "Mon, 30 Nov 2026 10:06:00"
-  },
-  {
-   "title": "Hindalco Share Price Highlights: Hindalco Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hindalco-share-price-live-updates-30-nov-2026/liveblog/136281970.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [
-    "HINDALCO"
-   ],
-   "pub": "Mon, 30 Nov 2026 10:06:00"
-  },
-  {
-   "title": "Kotak Bank Share Price Highlights: Kotak Bank Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/kotak-bank-stock-price-livestock-price-today-live-updates-30-nov-2026/liveblog/136281963.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [
-    "KOTAKBANK"
-   ],
-   "pub": "Mon, 30 Nov 2026 10:05:51"
-  },
-  {
-   "title": "Titan Company Share Price Highlights: Titan Company Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/titan-company-share-price-today-live-updates-30-nov-2026/liveblog/136281960.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [
-    "TITAN"
-   ],
-   "pub": "Mon, 30 Nov 2026 10:05:48"
-  },
-  {
-   "title": "Sun Pharma Share Price Highlights: Sun Pharma Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/sun-pharma-share-price-today-live-updates-30-nov-2026/liveblog/136281959.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [
-    "SUNPHARMA"
-   ],
-   "pub": "Mon, 30 Nov 2026 10:05:47"
-  },
-  {
-   "title": "Infosys Share Price Highlights: Infosys Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/infosys-share-price-today-live-updates-30-nov-2026/liveblog/136281953.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [
-    "INFY"
-   ],
-   "pub": "Mon, 30 Nov 2026 10:05:37"
-  },
-  {
-   "title": "Power Grid Share Price Highlights: Power Grid Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/power-grid-share-price-today-live-updates-30-nov-2026/liveblog/136281948.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [
-    "POWERGRID"
-   ],
-   "pub": "Mon, 30 Nov 2026 10:05:31"
-  },
-  {
-   "title": "Tata Consumer Share Price Highlights: Tata Consumer Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/tata-consumer-share-price-today-live-updates-30-nov-2026/liveblog/136281947.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [
-    "TATACONSUM"
-   ],
-   "pub": "Mon, 30 Nov 2026 10:05:31"
-  },
-  {
-   "title": "ONGC Share Price Highlights: ONGC Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/ongc-stock-price-livestock-price-today-live-updates-30-nov-2026/liveblog/136281946.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [
-    "ONGC"
-   ],
-   "pub": "Mon, 30 Nov 2026 10:05:30"
-  },
-  {
-   "title": "UltraTech Cem Share Price Highlights: UltraTech Cem. Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/ultratech-cem-share-price-today-live-30-nov-2026/liveblog/136281944.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [
-    "ULTRACEMCO"
-   ],
-   "pub": "Mon, 30 Nov 2026 10:05:30"
-  },
-  {
-   "title": "Adani Ports SEZ Share Price Highlights: Adani Ports SEZ Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/adani-ports-sez-share-price-live-30-nov-2026/liveblog/136281933.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [
-    "ADANIPORTS"
-   ],
-   "pub": "Mon, 30 Nov 2026 10:05:24"
-  },
-  {
    "title": "Eicher Motors Share Price Highlights: Eicher Motors Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/eicher-motors-stock-price-live-updates-30-nov-2026/liveblog/136281927.cms",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/eicher-motors-stock-price-live-updates-01-dec-2026/liveblog/136317171.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [
     "EICHERMOT"
    ],
-   "pub": "Mon, 30 Nov 2026 10:05:18"
-  },
-  {
-   "title": "JSW Steel Share Price Highlights: JSW Steel Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/jsw-steel-stock-price-livestock-price-today-live-updates-30-nov-2026/liveblog/136281926.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [
-    "JSWSTEEL"
-   ],
-   "pub": "Mon, 30 Nov 2026 10:05:18"
-  },
-  {
-   "title": "SBI Share Price Highlights: SBI Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/sbi-stock-price-today-live-30-nov-2026/liveblog/136281925.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [
-    "SBIN"
-   ],
-   "pub": "Mon, 30 Nov 2026 10:05:18"
-  },
-  {
-   "title": "Asian Paints Share Price Highlights: Asian Paints Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/asian-paints-share-price-live-30-nov-2026/liveblog/136281916.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [
-    "ASIANPAINT"
-   ],
-   "pub": "Mon, 30 Nov 2026 10:05:10"
-  },
-  {
-   "title": "SBI Life Share Price Highlights: SBI Life Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/sbi-life-stock-price-live-updates-30-nov-2026/liveblog/136281914.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [
-    "SBIN",
-    "SBILIFE"
-   ],
-   "pub": "Mon, 30 Nov 2026 10:05:06"
-  },
-  {
-   "title": "Tech Mahindra Share Price Highlights: Tech Mahindra Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/tech-mahindra-stock-price-today-live-30-nov-2026/liveblog/136281913.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [
-    "TECHM",
-    "M&M"
-   ],
-   "pub": "Mon, 30 Nov 2026 10:05:05"
+   "pub": "Tue, 01 Dec 2026 12:17:14"
   },
   {
    "title": "NTPC Share Price Highlights: NTPC Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/ntpc-share-price-today-live-30-nov-2026/liveblog/136281912.cms",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/ntpc-share-price-today-live-updates-01-dec-2026/liveblog/136317120.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [
     "NTPC"
    ],
-   "pub": "Mon, 30 Nov 2026 10:05:05"
+   "pub": "Tue, 01 Dec 2026 12:16:23"
   },
   {
-   "title": "ICICI Bank Share Price Highlights: ICICI Bank Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/icici-bank-share-price-today-live-30-nov-2026/liveblog/136281911.cms",
+   "title": "HDFC Bank to Max Healthcare: 10 Nifty 50 stocks that stole the show with up to 26% gains in November",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-to-max-healthcare-10-nifty-50-stocks-that-stole-the-show-with-up-to-26-gains-in-november/slideshow/136316135.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [
-    "ICICIBANK"
+    "HDFCBANK"
    ],
-   "pub": "Mon, 30 Nov 2026 10:05:05"
+   "pub": "Tue, 01 Dec 2026 11:24:35"
   },
   {
-   "title": "Mahindra Logistics falls 1.4% on Rs 11.9 crore net loss in Q4",
-   "link": "https://www.moneycontrol.com/news/buzzing-stocks/mahindra-logistics-falls-14rs-119-crore-net-lossq4_17530911.html",
-   "src": "moneycontrol.com",
+   "title": "ONGC Share Price Highlights: ONGC Stock Price History",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/ongc-stock-price-today-live-01-dec-2026/liveblog/136314010.cms",
+   "src": "economictimes.indiatimes.com",
    "stocks": [
-    "M&M"
+    "ONGC"
    ],
-   "pub": "Tue, 23 Apr 2024 09:46:12"
+   "pub": "Tue, 01 Dec 2026 10:07:10"
   },
   {
-   "title": "UBS issues #39;sell#39; tag on Bajaj Finance before housing unit board meet over listing",
-   "link": "https://www.moneycontrol.com/news/buzzing-stocks/ubs-issues-39sell39-tagbajaj-finance-before-housing-unit-board-meet-over-listing_17530761.html",
-   "src": "moneycontrol.com",
+   "title": "Cipla Share Price Highlights: Cipla Stock Price History",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/cipla-share-price-live-01-dec-2026/liveblog/136314003.cms",
+   "src": "economictimes.indiatimes.com",
    "stocks": [
-    "BAJFINANCE"
+    "CIPLA"
    ],
-   "pub": "Tue, 23 Apr 2024 08:55:01"
+   "pub": "Tue, 01 Dec 2026 10:06:57"
   },
   {
-   "title": "Buzzing Stocks: Wipro, Reliance, PSP Projects, Bajaj Electricals, Hero MotoCorp, TCP, Mahindra Logistics, IndusInd Bank and others",
-   "link": "https://www.moneycontrol.com/news/buzzing-stocks/buzzing-stocks-wipro-reliance-psp-projects-bajaj-electricals-hero-motocorp-tcp-mahindra-logistics-indusind-bankothers_17530561.html",
-   "src": "moneycontrol.com",
+   "title": "Hindalco Share Price Highlights: Hindalco Stock Price History",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hindalco-share-price-live-updates-01-dec-2026/liveblog/136313995.cms",
+   "src": "economictimes.indiatimes.com",
    "stocks": [
-    "RELIANCE",
-    "M&M"
+    "HINDALCO"
    ],
-   "pub": "Tue, 23 Apr 2024 06:15:49"
+   "pub": "Tue, 01 Dec 2026 10:06:45"
   },
   {
-   "title": "Retail traders chase leveraged bets on APL Apollo, Tata Steel amid selloff",
-   "link": "https://www.business-standard.com/markets/news/retail-traders-chase-leveraged-bets-on-apl-apollo-tata-steel-amid-selloff-126113000623_1.html",
-   "src": "business-standard.com",
+   "title": "Asian Paints Share Price Highlights: Asian Paints Stock Price History",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/asian-paints-share-price-live-updates-01-dec-2026/liveblog/136313992.cms",
+   "src": "economictimes.indiatimes.com",
    "stocks": [
-    "TATASTEEL"
+    "ASIANPAINT"
    ],
-   "pub": "Mon, 30 Nov 2026 15:09:47"
+   "pub": "Tue, 01 Dec 2026 10:06:43"
   },
   {
-   "title": "APL Apollo Tubes shares gain 5% as board to deliberate on Tata Steel deal",
-   "link": "https://www.business-standard.com/markets/news/apl-apollo-tubes-shares-gain-5-as-board-to-deliberate-on-tata-steel-deal-126113000555_1.html",
-   "src": "business-standard.com",
+   "title": "HCL Tech Share Price Highlights: HCL Tech Stock Price History",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hcl-tech-share-price-live-01-dec-2026/liveblog/136313986.cms",
+   "src": "economictimes.indiatimes.com",
    "stocks": [
-    "TATASTEEL"
+    "HCLTECH"
    ],
-   "pub": "Mon, 30 Nov 2026 14:27:05"
+   "pub": "Tue, 01 Dec 2026 10:06:32"
   },
   {
-   "title": "Gold, ICICI Bank, India exposure: Chris Wood's market playbook",
-   "link": "https://www.business-standard.com/markets/news/gold-icici-bank-india-exposure-chris-wood-s-market-playbook-126113000334_1.html",
-   "src": "business-standard.com",
+   "title": "Titan Company Share Price Highlights: Titan Company Stock Price History",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/titan-company-stock-price-live-updates-01-dec-2026/liveblog/136313984.cms",
+   "src": "economictimes.indiatimes.com",
    "stocks": [
-    "ICICIBANK"
+    "TITAN"
    ],
-   "pub": "Mon, 30 Nov 2026 11:44:07"
+   "pub": "Tue, 01 Dec 2026 10:06:31"
   },
   {
-   "title": "Tech Mahindra trades ex-bonus; Interarch Building Solutions turns ex-split",
-   "link": "https://www.business-standard.com/markets/news/tech-mahindra-trades-ex-bonus-interarch-building-solutions-turns-ex-split-126113000315_1.html",
-   "src": "business-standard.com",
+   "title": "HUL Share Price Highlights: HUL Stock Price History",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hul-share-price-today-live-updates-01-dec-2026/liveblog/136313983.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [
+    "HINDUNILVR"
+   ],
+   "pub": "Tue, 01 Dec 2026 10:06:30"
+  },
+  {
+   "title": "Tata Consumer Share Price Highlights: Tata Consumer Stock Price History",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/tata-consumer-stock-price-livestock-price-today-live-updates-01-dec-2026/liveblog/136313978.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [
+    "TATACONSUM"
+   ],
+   "pub": "Tue, 01 Dec 2026 10:06:19"
+  },
+  {
+   "title": "HDFC Bank Share Price Highlights: HDFC Bank Stock Price History",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hdfc-bank-share-price-live-01-dec-2026/liveblog/136313977.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [
+    "HDFCBANK"
+   ],
+   "pub": "Tue, 01 Dec 2026 10:06:19"
+  },
+  {
+   "title": "Adani Ports SEZ Share Price Highlights: Adani Ports SEZ Stock Price History",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/adani-ports-sez-stock-price-livestock-price-today-live-updates-01-dec-2026/liveblog/136313976.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [
+    "ADANIPORTS"
+   ],
+   "pub": "Tue, 01 Dec 2026 10:06:17"
+  },
+  {
+   "title": "Maruti Suzuki Share Price Highlights: Maruti Suzuki Stock Price History",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/maruti-suzuki-stock-price-today-live-01-dec-2026/liveblog/136313968.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [
+    "MARUTI"
+   ],
+   "pub": "Tue, 01 Dec 2026 10:06:07"
+  },
+  {
+   "title": "Infosys Share Price Highlights: Infosys Stock Price History",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/infosys-stock-price-today-live-01-dec-2026/liveblog/136313967.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [
+    "INFY"
+   ],
+   "pub": "Tue, 01 Dec 2026 10:06:05"
+  },
+  {
+   "title": "Nestle India Share Price Highlights: Nestle India Stock Price History",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/nestle-india-share-price-live-updates-01-dec-2026/liveblog/136313963.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [
+    "NESTLEIND"
+   ],
+   "pub": "Tue, 01 Dec 2026 10:05:54"
+  },
+  {
+   "title": "Bajaj Auto Share Price Highlights: Bajaj Auto Stock Price History",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/bajaj-auto-stock-price-today-live-01-dec-2026/liveblog/136313962.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [
+    "BAJAJ-AUTO"
+   ],
+   "pub": "Tue, 01 Dec 2026 10:05:54"
+  },
+  {
+   "title": "Bharti Airtel Share Price Highlights: Bharti Airtel Stock Price History",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/bharti-airtel-stock-price-livestock-price-today-live-updates-01-dec-2026/liveblog/136313959.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [
+    "BHARTIARTL"
+   ],
+   "pub": "Tue, 01 Dec 2026 10:05:52"
+  },
+  {
+   "title": "Grasim Inds Share Price Highlights: Grasim Inds. Stock Price History",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/grasim-inds-share-price-live-01-dec-2026/liveblog/136313952.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [
+    "GRASIM"
+   ],
+   "pub": "Tue, 01 Dec 2026 10:05:41"
+  },
+  {
+   "title": "Tech Mahindra Share Price Highlights: Tech Mahindra Stock Price History",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/tech-mahindra-share-price-live-updates-01-dec-2026/liveblog/136313951.cms",
+   "src": "economictimes.indiatimes.com",
    "stocks": [
     "TECHM",
     "M&M"
    ],
-   "pub": "Mon, 30 Nov 2026 11:31:00"
+   "pub": "Tue, 01 Dec 2026 10:05:41"
   },
   {
-   "title": "Jindal Drilling shares jump 16% as company wins two ONGC rig conracts",
-   "link": "https://www.business-standard.com/markets/news/jindal-drilling-shares-jump-16-as-company-wins-two-ongc-rig-conracts-126113000268_1.html",
+   "title": "Kotak Bank Share Price Highlights: Kotak Bank Stock Price History",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/kotak-bank-share-price-live-updates-01-dec-2026/liveblog/136313948.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [
+    "KOTAKBANK"
+   ],
+   "pub": "Tue, 01 Dec 2026 10:05:39"
+  },
+  {
+   "title": "Bajaj Finserv Share Price Highlights: Bajaj Finserv Stock Price History",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/bajaj-finserv-stock-price-livestock-price-today-live-updates-01-dec-2026/liveblog/136313944.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [
+    "BAJAJFINSV"
+   ],
+   "pub": "Tue, 01 Dec 2026 10:05:34"
+  },
+  {
+   "title": "Axis Bank Share Price Highlights: Axis Bank Stock Price History",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/axis-bank-stock-price-today-live-01-dec-2026/liveblog/136313942.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [
+    "AXISBANK"
+   ],
+   "pub": "Tue, 01 Dec 2026 10:05:29"
+  },
+  {
+   "title": "Hotel shares extend rally; Indian Hotels, ITC, EIH, Chalet surge up to 5%",
+   "link": "https://www.business-standard.com/markets/news/hotel-shares-extend-rally-indian-hotels-itc-eih-chalet-surge-up-to-5-126120100590_1.html",
    "src": "business-standard.com",
    "stocks": [
-    "ONGC"
+    "ITC"
    ],
-   "pub": "Mon, 30 Nov 2026 10:58:42"
+   "pub": "Tue, 01 Dec 2026 14:58:14"
+  },
+  {
+   "title": "Maruti Suzuki down 3% from day's high after posting 2.8% rise in Nov sales",
+   "link": "https://www.business-standard.com/markets/news/maruti-suzuki-down-3-from-day-s-high-after-posting-2-8-rise-in-nov-sales-126120100464_1.html",
+   "src": "business-standard.com",
+   "stocks": [
+    "MARUTI"
+   ],
+   "pub": "Tue, 01 Dec 2026 13:11:45"
+  },
+  {
+   "title": "Axis Bank shares rise 2% despite weak market mood; what's driving gains?",
+   "link": "https://www.business-standard.com/markets/news/axis-bank-share-price-rise-2-percent-despite-weak-market-mood-what-s-driving-gains-126120100273_1.html",
+   "src": "business-standard.com",
+   "stocks": [
+    "AXISBANK"
+   ],
+   "pub": "Tue, 01 Dec 2026 11:39:11"
+  },
+  {
+   "title": "Indigo Paints shares rally 8% as board to mull first-ever buyback on Dec 4",
+   "link": "https://www.business-standard.com/markets/news/indigo-paints-shares-rally-8-as-board-to-mull-first-ever-buyback-on-dec-4-126120100170_1.html",
+   "src": "business-standard.com",
+   "stocks": [
+    "INDIGO"
+   ],
+   "pub": "Tue, 01 Dec 2026 09:51:00"
+  },
+  {
+   "title": "4 in 5 IPOs list at divergent prices on NSE, BSE in 2 yrs: Cause for worry?",
+   "link": "https://www.business-standard.com/markets/news/4-in-5-ipos-list-at-divergent-prices-on-nse-bse-in-2-yrs-cause-for-worry-126120100163_1.html",
+   "src": "business-standard.com",
+   "stocks": [
+    "BSE"
+   ],
+   "pub": "Tue, 01 Dec 2026 09:39:30"
+  },
+  {
+   "title": "Grasim and Aditya Birla Capital shares in focus on Wednesday after  \u20b9799 crore block deal | Check details, stock returns",
+   "link": "https://www.livemint.com/market/stock-market-news/grasim-and-aditya-birla-capital-shares-in-focus-on-wednesday-after-799-crore-block-deal-check-details-stock-returns-11796132640001.html",
+   "src": "livemint.com",
+   "stocks": [
+    "GRASIM"
+   ],
+   "pub": "Tue, 01 Dec 2026 19:44:58"
+  },
+  {
+   "title": "Big development on Tata Steel-APL Apollo Tubes  \u20b928k deal - How news will impact shares, stock market tomorrow 2nd Dec",
+   "link": "https://www.livemint.com/market/stock-market-news/big-development-on-tata-steel-apl-apollo-tubes-rs-28k-deal-how-news-will-impact-shares-stock-market-tomorrow-1st-dec-11796128377134.html",
+   "src": "livemint.com",
+   "stocks": [
+    "TATASTEEL"
+   ],
+   "pub": "Tue, 01 Dec 2026 18:24:37"
+  },
+  {
+   "title": "Best Gautam Adani stock to buy: Adani Green Energy, Adani Power to Adani Ports \u2014 which is better? Experts' views, target",
+   "link": "https://www.livemint.com/market/stock-market-news/best-gautam-adani-stock-to-buy-adani-green-energy-adani-power-to-adani-ports-which-is-better-experts-views-target-11796112289063.html",
+   "src": "livemint.com",
+   "stocks": [
+    "ADANIPORTS"
+   ],
+   "pub": "Tue, 01 Dec 2026 14:45:14"
+  },
+  {
+   "title": "Indigo Paints shares jump 8% ahead of Dec 4 board meet: Buyback proposal, growth outlook and technical levels to watch",
+   "link": "https://www.livemint.com/market/stock-market-news/indigo-paints-shares-jump-8-ahead-of-dec-4-board-meet-buyback-proposal-growth-outlook-and-technical-levels-to-watch-11796103883999.html",
+   "src": "livemint.com",
+   "stocks": [
+    "INDIGO"
+   ],
+   "pub": "Tue, 01 Dec 2026 12:01:13"
+  },
+  {
+   "title": "Market Trading Guide: Castrol India, Signature Global among 4 stocks to buy for Wednesday",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-castrol-india-signature-global-among-4-stocks-to-buy-for-wednesday/slideshow/136339075.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [],
+   "pub": "Tue, 01 Dec 2026 21:17:02"
+  },
+  {
+   "title": "Singapore Airlines to inject up to $936 million into Air India to maintain stake",
+   "link": "https://economictimes.indiatimes.com/markets/companies/singapore-airlines-to-inject-up-to-936-million-into-air-india-to-maintain-stake/articleshow/136337669.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [],
+   "pub": "Tue, 01 Dec 2026 20:38:51"
+  },
+  {
+   "title": "S&P 500, Nasdaq rise as AI stocks extend rebound, kicking off December higher",
+   "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sp-500-nasdaq-open-higher-as-ai-stocks-continue-to-recover/articleshow/136336814.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [],
+   "pub": "Tue, 01 Dec 2026 20:37:29"
+  },
+  {
+   "title": "Sebi extends technology governance, cybersecurity framework to MII subsidiaries from April 2027",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-extends-technology-governance-cybersecurity-framework-to-mii-subsidiaries-from-april-2027/articleshow/136334523.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [],
+   "pub": "Tue, 01 Dec 2026 19:24:03"
+  },
+  {
+   "title": "Nasdaq jumps over 1% as AI stocks help Wall Street recoup more losses: Stock Market Live Updates",
+   "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-meta-tesla-nvidia-anthropic-amazon-amd-broadcom-fed-rate-hike-treasury-yield-news-1-december-2026/liveblog/136333379.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [],
+   "pub": "Tue, 01 Dec 2026 18:51:22"
+  },
+  {
+   "title": "Transparent margin models crucial for market participants to plan liquidity: SEBI Chairman",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/transparent-margin-models-crucial-for-market-participants-to-plan-liquidity-sebi-chairman/articleshow/136333050.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [],
+   "pub": "Tue, 01 Dec 2026 18:49:12"
+  },
+  {
+   "title": "Varun Beverages settles disclosure violation case with Sebi; pays Rs 22 lakh",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/varun-beverages-settles-disclosure-violation-case-with-sebi-pays-rs-22-lakh/articleshow/136332921.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [],
+   "pub": "Tue, 01 Dec 2026 18:47:06"
+  },
+  {
+   "title": "Foreign inflows to India stocks should stretch into 2027, BlackRock Investment Institute says",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/foreign-inflows-to-india-stocks-should-stretch-into-2027-blackrock-investment-institute-says/articleshow/136332808.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [],
+   "pub": "Tue, 01 Dec 2026 18:44:07"
   }
  ],
- "news_time": "30-Nov-2026 19:14 IST"
+ "news_time": "02-Dec-2026 02:40 IST"
 }
