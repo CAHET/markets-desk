@@ -1,20 +1,20 @@
 {
  "index": {
-  "date": "2026-12-03",
-  "nifty": 25648.5,
-  "ema200": 24175.2,
-  "rsi10": 58.8,
-  "rsi3": 38.7,
+  "date": "2026-12-04",
+  "nifty": 25621.4,
+  "ema200": 24189.5,
+  "rsi10": 58.1,
+  "rsi3": 36.3,
   "trend_up": true,
-  "vix": 15.3,
+  "vix": 15.6,
   "vix_med20": 16.1,
-  "banknifty": 63275.7,
+  "banknifty": 63053.5,
   "nifty_chg": -0.1,
   "s04_entry": false,
   "s04_near": false,
   "s04_exit_zone": true
  },
- "updated": "03-Dec-2026 17:23 IST",
+ "updated": "04-Dec-2026 09:50 IST",
  "stocks": [
   {
    "sym": "ADANIENT",
@@ -1100,166 +1100,177 @@
  },
  "news": [
   {
-   "title": "Market Trading Guide: Trent among 3 stocks to buy on Thursday for healthy returns",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-trent-among-3-stocks-to-buy-on-thursday-for-healthy-returns/slideshow/136382493.cms",
+   "title": "HDFC Life among 4 stocks closing below 200-DMA",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-life-among-4-stocks-closing-below-200-dma/slideshow/136438834.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [
-    "TRENT"
+    "HDFCLIFE"
    ],
-   "pub": "Wed, 02 Dec 2026 21:12:08"
+   "pub": "Fri, 04 Dec 2026 08:41:46"
   },
   {
-   "title": "Anand Mahindra remembers Warren Buffett as 'Warren the Wise', highlights his message on compounding kindness",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/anand-mahindra-remembers-warren-buffett-as-warren-the-wise-highlights-his-message-on-compounding-kindness/articleshow/136377563.cms",
+   "title": "Tech Mahindra Share Price Live Updates: Tech Mahindra Stock Price History",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/tech-mahindra-share-price-live-03-dec-2026/liveblog/136405827.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [
+    "TECHM",
     "M&M"
    ],
-   "pub": "Wed, 02 Dec 2026 19:09:01"
-  },
-  {
-   "title": "HDFC Bank Share Price Live Updates: HDFC Bank Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hdfc-bank-share-price-live-updates-02-dec-2026/liveblog/136363142.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [
-    "HDFCBANK"
-   ],
-   "pub": "Wed, 02 Dec 2026 12:19:04"
-  },
-  {
-   "title": "Tata Steel Share Price Live Updates: Tata Steel Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/tata-steel-share-price-today-live-02-dec-2026/liveblog/136362994.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [
-    "TATASTEEL"
-   ],
-   "pub": "Wed, 02 Dec 2026 12:17:21"
-  },
-  {
-   "title": "Sun Pharma Share Price Live Updates: Sun Pharma Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/sun-pharma-share-price-today-live-updates-02-dec-2026/liveblog/136358894.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [
-    "SUNPHARMA"
-   ],
-   "pub": "Wed, 02 Dec 2026 10:08:02"
-  },
-  {
-   "title": "Kotak Bank Share Price Highlights: Kotak Bank Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/kotak-bank-stock-price-live-updates-02-dec-2026/liveblog/136358878.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [
-    "KOTAKBANK"
-   ],
-   "pub": "Wed, 02 Dec 2026 10:07:49"
-  },
-  {
-   "title": "Bajaj Finserv Share Price Highlights: Bajaj Finserv Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/bajaj-finserv-stock-price-live-updates-02-dec-2026/liveblog/136358855.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [
-    "BAJAJFINSV"
-   ],
-   "pub": "Wed, 02 Dec 2026 10:07:32"
-  },
-  {
-   "title": "Jio Financial Services Share Price Highlights: Jio Financial Services Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/jio-financial-services-share-price-live-02-dec-2026/liveblog/136358846.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [
-    "JIOFIN"
-   ],
-   "pub": "Wed, 02 Dec 2026 10:07:23"
-  },
-  {
-   "title": "Maruti Suzuki Share Price Highlights: Maruti Suzuki Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/maruti-suzuki-stock-price-today-live-02-dec-2026/liveblog/136358842.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [
-    "MARUTI"
-   ],
-   "pub": "Wed, 02 Dec 2026 10:07:22"
-  },
-  {
-   "title": "Infosys Share Price Highlights: Infosys Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/infosys-share-price-today-live-updates-02-dec-2026/liveblog/136358841.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [
-    "INFY"
-   ],
-   "pub": "Wed, 02 Dec 2026 10:07:22"
-  },
-  {
-   "title": "Eicher Motors Share Price Live Updates: Eicher Motors Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/eicher-motors-share-price-today-live-updates-02-dec-2026/liveblog/136358839.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [
-    "EICHERMOT"
-   ],
-   "pub": "Wed, 02 Dec 2026 10:07:19"
-  },
-  {
-   "title": "Axis Bank Share Price Live Updates: Axis Bank Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/axis-bank-stock-price-live-updates-02-dec-2026/liveblog/136358829.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [
-    "AXISBANK"
-   ],
-   "pub": "Wed, 02 Dec 2026 10:07:10"
+   "pub": "Thu, 03 Dec 2026 12:22:01"
   },
   {
    "title": "HUL Share Price Live Updates: HUL Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hul-stock-price-live-updates-02-dec-2026/liveblog/136358828.cms",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hul-share-price-today-live-03-dec-2026/liveblog/136405773.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [
     "HINDUNILVR"
    ],
-   "pub": "Wed, 02 Dec 2026 10:07:09"
+   "pub": "Thu, 03 Dec 2026 12:21:35"
   },
   {
-   "title": "ITC Share Price Highlights: ITC Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/itc-share-price-today-live-02-dec-2026/liveblog/136358827.cms",
+   "title": "Jio Financial Services Share Price Live Updates: Jio Financial Services Stock Price History",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/jio-financial-services-share-price-today-live-03-dec-2026/liveblog/136405739.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [
-    "ITC"
+    "JIOFIN"
    ],
-   "pub": "Wed, 02 Dec 2026 10:07:09"
+   "pub": "Thu, 03 Dec 2026 12:20:44"
   },
   {
-   "title": "NTPC Share Price Live Updates: NTPC Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/ntpc-stock-price-live-updates-02-dec-2026/liveblog/136358816.cms",
+   "title": "Tata Consumer Share Price Live Updates: Tata Consumer Stock Price History",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/tata-consumer-stock-price-today-live-03-dec-2026/liveblog/136405729.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [
-    "NTPC"
+    "TATACONSUM"
    ],
-   "pub": "Wed, 02 Dec 2026 10:06:57"
+   "pub": "Thu, 03 Dec 2026 12:20:32"
+  },
+  {
+   "title": "Nestle India Share Price Live Updates: Nestle India Stock Price History",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/nestle-india-share-price-live-03-dec-2026/liveblog/136405663.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [
+    "NESTLEIND"
+   ],
+   "pub": "Thu, 03 Dec 2026 12:19:24"
+  },
+  {
+   "title": "Maruti Suzuki Share Price Highlights: Maruti Suzuki Stock Price History",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/maruti-suzuki-share-price-live-03-dec-2026/liveblog/136401253.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [
+    "MARUTI"
+   ],
+   "pub": "Thu, 03 Dec 2026 10:05:53"
+  },
+  {
+   "title": "Adani Ports SEZ Share Price Highlights: Adani Ports SEZ Stock Price History",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/adani-ports-sez-share-price-today-live-updates-03-dec-2026/liveblog/136401251.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [
+    "ADANIPORTS"
+   ],
+   "pub": "Thu, 03 Dec 2026 10:05:53"
   },
   {
    "title": "Cipla Share Price Highlights: Cipla Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/cipla-stock-price-livestock-price-today-live-updates-02-dec-2026/liveblog/136358811.cms",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/cipla-share-price-today-live-03-dec-2026/liveblog/136401241.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [
     "CIPLA"
    ],
-   "pub": "Wed, 02 Dec 2026 10:06:57"
+   "pub": "Thu, 03 Dec 2026 10:05:40"
   },
   {
-   "title": "UltraTech Cem Share Price Highlights: UltraTech Cem. Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/ultratech-cem-share-price-today-live-02-dec-2026/liveblog/136358808.cms",
+   "title": "Coal India Share Price Highlights: Coal India Ltd Stock Price History",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/coal-india-ltd-share-price-today-live-03-dec-2026/liveblog/136401239.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [
-    "ULTRACEMCO"
+    "COALINDIA"
    ],
-   "pub": "Wed, 02 Dec 2026 10:06:53"
+   "pub": "Thu, 03 Dec 2026 10:05:40"
   },
   {
-   "title": "Bharti Airtel Share Price Highlights: Bharti Airtel Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/bharti-airtel-share-price-live-02-dec-2026/liveblog/136358798.cms",
+   "title": "Bajaj Auto Share Price Highlights: Bajaj Auto Stock Price History",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/bajaj-auto-share-price-live-updates-03-dec-2026/liveblog/136401226.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [
-    "BHARTIARTL"
+    "BAJAJ-AUTO"
    ],
-   "pub": "Wed, 02 Dec 2026 10:06:44"
+   "pub": "Thu, 03 Dec 2026 10:05:28"
+  },
+  {
+   "title": "SBI Life Share Price Highlights: SBI Life Stock Price History",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/sbi-life-share-price-live-updates-03-dec-2026/liveblog/136401225.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [
+    "SBIN",
+    "SBILIFE"
+   ],
+   "pub": "Thu, 03 Dec 2026 10:05:28"
+  },
+  {
+   "title": "Kotak Bank Share Price Highlights: Kotak Bank Stock Price History",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/kotak-bank-share-price-live-03-dec-2026/liveblog/136401223.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [
+    "KOTAKBANK"
+   ],
+   "pub": "Thu, 03 Dec 2026 10:05:27"
+  },
+  {
+   "title": "Tata Motors PV Share Price Highlights: Tata Motors PV Stock Price History",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/tata-motors-pv-share-price-today-live-updates-03-dec-2026/liveblog/136401207.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [
+    "TMPV"
+   ],
+   "pub": "Thu, 03 Dec 2026 10:05:15"
+  },
+  {
+   "title": "Axis Bank Share Price Highlights: Axis Bank Stock Price History",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/axis-bank-share-price-today-live-updates-03-dec-2026/liveblog/136401206.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [
+    "AXISBANK"
+   ],
+   "pub": "Thu, 03 Dec 2026 10:05:15"
+  },
+  {
+   "title": "TCS Share Price Highlights: TCS Stock Price History",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/tcs-stock-price-livestock-price-today-live-updates-03-dec-2026/liveblog/136401191.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [
+    "TCS"
+   ],
+   "pub": "Thu, 03 Dec 2026 10:05:02"
+  },
+  {
+   "title": "Infosys Share Price Highlights: Infosys Stock Price History",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/infosys-share-price-today-live-updates-03-dec-2026/liveblog/136401189.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [
+    "INFY"
+   ],
+   "pub": "Thu, 03 Dec 2026 10:05:02"
+  },
+  {
+   "title": "ICICI Bank Share Price Highlights: ICICI Bank Stock Price History",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/icici-bank-stock-price-today-live-03-dec-2026/liveblog/136401188.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [
+    "ICICIBANK"
+   ],
+   "pub": "Thu, 03 Dec 2026 10:05:00"
+  },
+  {
+   "title": "HDFC Bank Share Price Highlights: HDFC Bank Stock Price History",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hdfc-bank-share-price-live-updates-03-dec-2026/liveblog/136401174.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [
+    "HDFCBANK"
+   ],
+   "pub": "Thu, 03 Dec 2026 10:04:50"
   },
   {
    "title": "Mahindra Logistics falls 1.4% on Rs 11.9 crore net loss in Q4",
@@ -1290,160 +1301,136 @@
    "pub": "Tue, 23 Apr 2024 06:15:49"
   },
   {
-   "title": "BSE gets Sebi's approval to launch derivatives on MSCI India index",
-   "link": "https://www.business-standard.com/markets/news/bse-gets-sebi-s-approval-to-launch-derivatives-on-msci-india-index-126120201363_1.html",
-   "src": "business-standard.com",
+   "title": "Top stocks to watch today: Tata Steel, Dr Reddy's, TVS Motor, Paras Defence, IEX and 10 others in focus on 4 December",
+   "link": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-steel-dr-reddys-tvs-motor-paras-defence-iex-and-10-others-in-focus-on-4-december-11796352735281.html",
+   "src": "livemint.com",
+   "stocks": [
+    "TATASTEEL",
+    "DRREDDY"
+   ],
+   "pub": "Fri, 04 Dec 2026 08:46:35"
+  },
+  {
+   "title": "NSE SME stock with 1:10 stock split history jumps despite weak bias on Dalal Street, gets BSE nod for mainboard listing",
+   "link": "https://www.livemint.com/market/stock-market-news/nse-sme-stock-with-1-10-stock-split-history-jumps-despite-weak-bias-on-dalal-street-gets-bse-nod-for-mainboard-listing-11796295738303.html",
+   "src": "livemint.com",
    "stocks": [
     "BSE"
    ],
-   "pub": "Wed, 02 Dec 2026 21:44:53"
+   "pub": "Thu, 03 Dec 2026 17:08:15"
   },
   {
-   "title": "Brokerages turn positive on APL Apollo after Tata Steel recasts deal",
-   "link": "https://www.business-standard.com/markets/news/tata-steel-apl-apollo-reworked-deal-brokerages-minority-shareholders-126120200492_1.html",
-   "src": "business-standard.com",
-   "stocks": [
-    "TATASTEEL"
-   ],
-   "pub": "Wed, 02 Dec 2026 13:37:59"
-  },
-  {
-   "title": "Trent jumps 4% in weak market, hits new high; stock up 32% in two months",
-   "link": "https://www.business-standard.com/markets/news/trent-jumps-4-in-weak-market-hits-new-high-stock-up-32-in-two-months-126120200468_1.html",
-   "src": "business-standard.com",
-   "stocks": [
-    "TRENT"
-   ],
-   "pub": "Wed, 02 Dec 2026 13:33:09"
-  },
-  {
-   "title": "Brent rebounds as Hormuz risks revive, $100 back in focus: Kotak Neo",
-   "link": "https://www.business-standard.com/markets/news/brent-rebounds-as-hormuz-risks-revive-100-back-in-focus-kotak-neo-126120200437_1.html",
-   "src": "business-standard.com",
-   "stocks": [
-    "KOTAKBANK"
-   ],
-   "pub": "Wed, 02 Dec 2026 13:02:59"
-  },
-  {
-   "title": "APL Apollo zooms 5% as Tata Steel revises deal; what's driving the stock?",
-   "link": "https://www.business-standard.com/markets/news/apl-apollo-share-price-zooms-5-as-tata-steel-revises-deal-what-s-driving-the-stock-126120200197_1.html",
-   "src": "business-standard.com",
-   "stocks": [
-    "TATASTEEL"
-   ],
-   "pub": "Wed, 02 Dec 2026 09:51:32"
-  },
-  {
-   "title": "Stocks to watch: Tata Steel, APL Apollo, Paytm, Emcure Pharma, Eicher, CESC",
-   "link": "https://www.business-standard.com/markets/news/stocks-to-watch-december-2-tata-steel-apl-apollo-paytm-emcure-pharma-eicher-cesc-126120200098_1.html",
-   "src": "business-standard.com",
-   "stocks": [
-    "TATASTEEL",
-    "EICHERMOT"
-   ],
-   "pub": "Wed, 02 Dec 2026 08:02:23"
-  },
-  {
-   "title": "US-based FPI GQG Partners trims stake in Adani Enterprises to 3.35% by offloading 2,674,700 company shares. Details here",
-   "link": "https://www.livemint.com/market/stock-market-news/usbased-fpi-gqg-partners-trims-stake-in-adani-enterprises-to-3-35-by-offloading-2-674-700-company-shares-details-here-11796210739792.html",
-   "src": "livemint.com",
-   "stocks": [
-    "ADANIENT"
-   ],
-   "pub": "Wed, 02 Dec 2026 17:23:35"
-  },
-  {
-   "title": "Best telecom stock to buy: Vodafone Idea vs Jio Platforms vs Bharti Airtel \u2014 which is a better share? What experts say?",
-   "link": "https://www.livemint.com/market/stock-market-news/best-telecom-stock-to-buy-vodafone-idea-vs-jio-platforms-vs-bharti-airtel-which-is-a-better-share-what-experts-say-11796200559653.html",
-   "src": "livemint.com",
-   "stocks": [
-    "BHARTIARTL"
-   ],
-   "pub": "Wed, 02 Dec 2026 15:04:29"
-  },
-  {
-   "title": "Tata Steel shares: Jefferies, CLSA, Nuvama, Morgan Stanley see up to 50% rise; should you buy after new APL Apollo offer",
-   "link": "https://www.livemint.com/market/stock-market-news/tata-steel-shares-jefferies-clsa-nuvama-morgan-stanley-see-up-to-50-rise-should-you-buy-after-new-apl-apollo-offer-11796197110248.html",
-   "src": "livemint.com",
-   "stocks": [
-    "TATASTEEL"
-   ],
-   "pub": "Wed, 02 Dec 2026 13:43:18"
-  },
-  {
-   "title": "Stocks to buy: Jio, Infosys, NTPC - 3 technical picks by Ventura for up to 21% gains | Check targets, stop loss",
-   "link": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-jio-infosys-ntpc-3-technical-picks-by-ventura-for-up-to-21-gains-check-targets-stop-loss-11796197367233.html",
-   "src": "livemint.com",
-   "stocks": [
-    "INFY",
-    "NTPC"
-   ],
-   "pub": "Wed, 02 Dec 2026 13:30:12"
-  },
-  {
-   "title": "Dollar climbs as traders bet on US growth, interest rate hikes",
-   "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-climbs-as-traders-bet-on-us-growth-interest-rate-hikes/articleshow/136397240.cms",
+   "title": "Max Healthcare among 6 stocks showing White Marubozu Pattern",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/max-healthcare-among-6-stocks-showing-white-marubozu-pattern/slideshow/136439828.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [],
-   "pub": "Thu, 03 Dec 2026 07:27:44"
+   "pub": "Fri, 04 Dec 2026 09:30:41"
   },
   {
-   "title": "Global Market Today: Asian stocks post modest gains, oil advances",
-   "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-post-modest-gains-oil-advances/articleshow/136396125.cms",
+   "title": "Vedanta Aluminium Metal among 3 stocks closing below VWAP",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/vedanta-aluminium-metal-among-3-stocks-closing-below-vwap/slideshow/136439705.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [],
-   "pub": "Thu, 03 Dec 2026 06:21:35"
+   "pub": "Fri, 04 Dec 2026 09:26:17"
   },
   {
-   "title": "Nvidia CEO Jensen Huang admits AI chip smuggling to China",
-   "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-ceo-jensen-huang-admits-ai-chip-smuggling-to-china/articleshow/136396219.cms",
+   "title": "Brainbees Solutions among 5 stocks showing RSI Trending Up",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/brainbees-solutions-among-5-stocks-showing-rsi-trending-up/slideshow/136439515.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [],
-   "pub": "Thu, 03 Dec 2026 06:00:00"
+   "pub": "Fri, 04 Dec 2026 09:17:11"
   },
   {
-   "title": "Why Warren Buffett largely stayed away from India's booming economy",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/india-legacy-one-visit-the-paytm-loss-and-ajit-jain/articleshow/136395704.cms",
+   "title": "India\u2019s growth-stock trade roars back after a bruising 2025",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/indias-growth-stock-trade-roars-back-after-a-bruising-2025/articleshow/136438958.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [],
-   "pub": "Thu, 03 Dec 2026 05:59:29"
+   "pub": "Fri, 04 Dec 2026 08:58:22"
   },
   {
-   "title": "Vietnam EV maker reports over $1 bn Q3 loss despite rising sales",
-   "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/vietnam-ev-maker-reports-over-1-bn-q3-loss-despite-rising-sales/articleshow/136382910.cms",
+   "title": "KKR-backed InCred Holdings sets IPO price band, eyes $1 billion valuation",
+   "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/kkr-backed-incred-holdings-seeks-1-billion-valuation-in-india-ipo/articleshow/136438222.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [],
-   "pub": "Wed, 02 Dec 2026 21:38:00"
+   "pub": "Fri, 04 Dec 2026 08:12:52"
   },
   {
-   "title": "FIU imposes over Rs 8-crore penalty on US crypto exchange Kraken",
-   "link": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/fiu-imposes-over-rs-8-crore-penalty-on-us-crypto-exchange-kraken/articleshow/136382848.cms",
+   "title": "Dollar heads for sixth weekly gain as bets on Fed tightening grow",
+   "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow/articleshow/136437930.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [],
-   "pub": "Wed, 02 Dec 2026 21:31:07"
+   "pub": "Fri, 04 Dec 2026 07:49:13"
   },
   {
-   "title": "Govt clears urban infrastructure projects worth Rs 6,100 crore across six states",
-   "link": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/govt-clears-urban-infrastructure-projects-worth-rs-6100-crore-across-six-states/articleshow/136382715.cms",
+   "title": "Gold little changed ahead of US payrolls data",
+   "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-little-changed-ahead-of-us-payrolls-data/articleshow/136437703.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [],
-   "pub": "Wed, 02 Dec 2026 21:28:09"
+   "pub": "Fri, 04 Dec 2026 07:36:28"
   },
   {
-   "title": "Realty firms must focus on building affordable housing projects: Union Min Tokhan Sahu",
-   "link": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/realty-firms-must-focus-on-building-affordable-housing-projects-union-min-tokhan-sahu/articleshow/136377843.cms",
+   "title": "Oil inches up after more than 2% drop, investors eye Middle East disruptions",
+   "link": "https://economictimes.indiatimes.com/markets/commodities/news/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions/articleshow/136437692.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [],
-   "pub": "Wed, 02 Dec 2026 19:13:49"
+   "pub": "Fri, 04 Dec 2026 07:33:02"
   },
   {
-   "title": "SEBI clarifies norms for dual directorships on AMC and sponsor group company boards",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-clarifies-norms-for-dual-directorships-on-amc-and-sponsor-group-company-boards/articleshow/136377744.cms",
+   "title": "Stock Market Live Updates: Sensex rises 50 pts ahead of RBI MPC decision, Nifty below 25,650; IT stocks rally",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-steel-tvs-motor-share-price-04-december-2026/liveblog/136437667.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [],
-   "pub": "Wed, 02 Dec 2026 19:11:56"
+   "pub": "Fri, 04 Dec 2026 07:18:23"
+  },
+  {
+   "title": "Global Market Today: Asian stocks rise as Korea rallies, Bitcoin sinks",
+   "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-to-track-us-chip-rally-bitcoin-sinks/articleshow/136437109.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [],
+   "pub": "Fri, 04 Dec 2026 06:33:49"
+  },
+  {
+   "title": "Mapping the Market: Goldman shares ready to rebound",
+   "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/mapping-the-market-goldman-shares-ready-to-rebound/articleshow/136424728.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [],
+   "pub": "Thu, 03 Dec 2026 20:45:07"
+  },
+  {
+   "title": "American Eagle falls as concerns around women's denim business linger",
+   "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/american-eagle-falls-as-concerns-around-womens-denim-business-linger/articleshow/136424640.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [],
+   "pub": "Thu, 03 Dec 2026 20:42:59"
+  },
+  {
+   "title": "IEX incorporates wholly-owned subsidiary for mineral trading",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/iex-incorporates-wholly-owned-subsidiary-for-mineral-trading/articleshow/136421938.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [],
+   "pub": "Thu, 03 Dec 2026 19:23:20"
+  },
+  {
+   "title": "Morgan Stanley raises NSE target price by 20% to Rs 2,785; raises FY27-FY29 EPS estimates",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/morgan-stanley-raises-nse-target-price-by-20-to-rs-2785-raises-fy27-fy29-eps-estimates/articleshow/136421834.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [],
+   "pub": "Thu, 03 Dec 2026 19:21:42"
+  },
+  {
+   "title": "SEBI eases approval norms for conversion of privately listed InvITs into public InvITs",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-eases-approval-norms-for-conversion-of-privately-listed-invits-into-public-invits/articleshow/136421771.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [],
+   "pub": "Thu, 03 Dec 2026 19:19:43"
+  },
+  {
+   "title": "V-Marc India, 10 others pay Rs 7-cr to settle Sebi case over alleged IPO irregularities",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/v-marc-india-10-others-pay-rs-7-cr-to-settle-sebi-case-over-alleged-ipo-irregularities/articleshow/136420691.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [],
+   "pub": "Thu, 03 Dec 2026 19:18:11"
   }
  ],
- "news_time": "03-Dec-2026 07:53 IST"
+ "news_time": "04-Dec-2026 09:50 IST"
 }
