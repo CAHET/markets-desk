@@ -1,20 +1,21 @@
 {
  "index": {
-  "date": "2026-12-07",
-  "nifty": 25921.2,
-  "ema200": 24207.5,
-  "rsi10": 63.8,
-  "rsi3": 68.7,
+  "date": "2026-12-04",
+  "nifty": 25698.9,
+  "ema200": 24190.3,
+  "rsi10": 59.8,
+  "rsi3": 45.6,
   "trend_up": true,
   "vix": 15.1,
   "vix_med20": 16.1,
-  "banknifty": 64265.6,
-  "nifty_chg": 0.9,
+  "banknifty": 64118.8,
+  "nifty_chg": 0.2,
   "s04_entry": false,
   "s04_near": false,
-  "s04_exit_zone": true
+  "s04_exit_zone": true,
+  "distribution_days_25": 1
  },
- "updated": "07-Dec-2026 19:01 IST",
+ "updated": "08-Dec-2026 04:38 IST",
  "stocks": [
   {
    "sym": "ADANIENT",
@@ -867,7 +868,7 @@
    "lh_stop": 10368.5
   }
  ],
- "scan_time": "04-Dec-2026 23:44 IST",
+ "scan_time": "08-Dec-2026 04:38 IST",
  "signal_log": [
   {
    "date": "2026-11-25",
@@ -952,6 +953,14 @@
    "lh": [
     "MAXHEALTH"
    ]
+  },
+  {
+   "date": "2026-12-04",
+   "nifty": 25698.9,
+   "rsi10": 59.8,
+   "entry": false,
+   "stocks": [],
+   "lh": []
   },
   {
    "date": "2026-12-04",
