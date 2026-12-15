@@ -1,20 +1,21 @@
 {
  "index": {
-  "date": "2026-12-15",
-  "nifty": 25896.9,
-  "ema200": 24305.8,
-  "rsi10": 59.8,
-  "rsi3": 52.8,
+  "date": "2026-12-14",
+  "nifty": 25931.5,
+  "ema200": 24289.8,
+  "rsi10": 61.1,
+  "rsi3": 61.0,
   "trend_up": true,
-  "vix": 14.5,
-  "vix_med20": 15.5,
-  "banknifty": 64033.9,
-  "nifty_chg": -0.1,
+  "vix": 15.0,
+  "vix_med20": 15.6,
+  "banknifty": 64391.6,
+  "nifty_chg": 0.0,
   "s04_entry": false,
   "s04_near": false,
-  "s04_exit_zone": true
+  "s04_exit_zone": true,
+  "distribution_days_25": 1
  },
- "updated": "15-Dec-2026 12:24 IST",
+ "updated": "16-Dec-2026 04:41 IST",
  "stocks": [
   {
    "sym": "ADANIENT",
@@ -1159,319 +1160,314 @@
  },
  "news": [
   {
-   "title": "Stock Market Highlights: Sensex ends choppy post CAS, Nifty below 25,900; Trent, ITC drop 2% each",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-wipro-glenmark-pharma-share-price-14-december-2026/liveblog/136713293.cms",
+   "title": "HDFC Bank, TCS, among 10 most attractive stocks to bet on, Motilal Oswal study shows. See full list",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-tcs-among-10-most-attractive-stocks-to-bet-on-motilal-oswal-study-shows-see-full-list/slideshow/136748749.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [
-    "ITC",
-    "TRENT"
+    "HDFCBANK",
+    "TCS"
    ],
-   "pub": "Mon, 14 Dec 2026 07:09:21"
+   "pub": "Tue, 15 Dec 2026 11:49:22"
   },
   {
-   "title": "India's 10-year G-sec yield may ease to 7.1% by December-end, 6.75-7% by March 2027: SBI",
-   "link": "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-g-sec-yield-may-ease-to-7-1-by-december-end-6-75-7-by-march-2027-sbi/articleshow/136695013.cms",
+   "title": "Adani Ports, BEL among Motilal Oswal\u2019s top 10 least attractive stocks. Do you own any?",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/adani-ports-bel-among-motilal-oswals-top-10-least-attractive-stocks-do-you-own-any/slideshow/136748517.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [
-    "SBIN"
+    "ADANIPORTS"
    ],
-   "pub": "Sun, 13 Dec 2026 11:31:25"
+   "pub": "Tue, 15 Dec 2026 11:38:21"
   },
   {
-   "title": "Titan Company to raise Rs 2,500 crore through NCDs",
-   "link": "https://economictimes.indiatimes.com/markets/bonds/titan-company-to-raise-rs-2500-crore-through-ncds/articleshow/136680354.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [
-    "TITAN"
-   ],
-   "pub": "Sat, 12 Dec 2026 17:43:14"
-  },
-  {
-   "title": "Rs 8 lakh crore in 5 years! SBI, Bharti Airtel among biggest wealth creators. How many do you know?",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/rs-8-lakh-crore-in-5-years-sbi-bharti-airtel-among-biggest-wealth-creators-how-many-do-you-know/slideshow/136677783.cms",
+   "title": "Stock Market Highlights: Sensex falls 143 pts to close at 84,459 post CAS, Nifty ends flat; Infosys drops 2%, SBI Life up 2%",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-lt-mm-share-price-15-december-2026/liveblog/136744055.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [
     "SBIN",
-    "BHARTIARTL"
+    "INFY",
+    "SBILIFE"
    ],
-   "pub": "Sat, 12 Dec 2026 15:20:34"
+   "pub": "Tue, 15 Dec 2026 07:02:23"
   },
   {
-   "title": "Angel One, BSE: Capital market stks rise up to 7% on LTCG tax removal buzz",
-   "link": "https://www.business-standard.com/markets/news/angel-one-bse-capital-market-stks-rise-up-to-6-on-ltcg-tax-removal-buzz-126121400565_1.html",
-   "src": "business-standard.com",
+   "title": "Gold price outlook 2027: Kotak Neo sees yellow metal rising to $4,450 \u2014 what its 3 scenarios mean for investors",
+   "link": "https://www.livemint.com/market/commodities/gold-price-outlook-2027-kotak-neo-sees-yellow-metal-rising-to-4-450-what-its-3-scenarios-mean-for-investors-11797346194616.html",
+   "src": "livemint.com",
+   "stocks": [
+    "KOTAKBANK"
+   ],
+   "pub": "Tue, 15 Dec 2026 21:35:05"
+  },
+  {
+   "title": "Call to raise GST on gold: Kotak flags unofficial import surge as higher customs duty fails to check demand",
+   "link": "https://www.livemint.com/market/commodities/call-to-raise-gst-on-gold-kotak-flags-unofficial-import-surge-as-higher-customs-duty-fails-to-check-demand-11797341963657.html",
+   "src": "livemint.com",
+   "stocks": [
+    "KOTAKBANK"
+   ],
+   "pub": "Tue, 15 Dec 2026 19:46:59"
+  },
+  {
+   "title": "Nifty 50 at 32,200 in 2027? Kotak Neo identifies two key factors that could drive the index higher in bull case",
+   "link": "https://www.livemint.com/market/stock-market-news/nifty-50-at-32-200-in-2027-kotak-neo-identifies-two-key-factors-that-could-drive-the-index-higher-in-bull-case-11797341446208.html",
+   "src": "livemint.com",
+   "stocks": [
+    "KOTAKBANK"
+   ],
+   "pub": "Tue, 15 Dec 2026 19:33:49"
+  },
+  {
+   "title": "Infosys Q3 quarterly results FY 2027 date and time: IT major's December quarter earning schedule out; stock down 28% YTD",
+   "link": "https://www.livemint.com/market/stock-market-news/infosys-q3-quarterly-results-fy-2027-date-and-time-it-majors-december-quarter-earning-schedule-out-stock-down-28-ytd-11797338034380.html",
+   "src": "livemint.com",
+   "stocks": [
+    "INFY"
+   ],
+   "pub": "Tue, 15 Dec 2026 18:54:11"
+  },
+  {
+   "title": "Dalal Street's unlikely winner! BSE shares rally 53% in a year as Sensex slips into red - Will rally continue in 2027?",
+   "link": "https://www.livemint.com/market/stock-market-news/dalal-streets-unlikely-winner-bse-shares-rally-53-in-a-year-as-sensex-slips-into-red-will-rally-continue-in-2027-11797336832448.html",
+   "src": "livemint.com",
    "stocks": [
     "BSE"
    ],
-   "pub": "Mon, 14 Dec 2026 14:05:32"
+   "pub": "Tue, 15 Dec 2026 18:35:51"
   },
   {
-   "title": "Maruti Suzuki shares fall over 3% as supplier fire threatens production",
-   "link": "https://www.business-standard.com/markets/news/maruti-suzuki-shares-fall-over-3-as-supplier-fire-threatens-production-126121400241_1.html",
-   "src": "business-standard.com",
+   "title": "Sun Pharma, Eicher Motors, HDFC Life shares: Top 3 stocks to buy; check ratings, target price, stop loss by Jay Thakkar",
+   "link": "https://www.livemint.com/market/stock-market-news/sun-pharma-eicher-motors-hdfc-life-shares-top-3-stocks-to-buy-check-ratings-target-price-stop-loss-by-jay-thakkar-11797333618902.html",
+   "src": "livemint.com",
    "stocks": [
-    "MARUTI"
-   ],
-   "pub": "Mon, 14 Dec 2026 10:36:20"
-  },
-  {
-   "title": "Axis Bank, ITC among 3 stocks with bullish chart set-up, says Hitesh Rathi",
-   "link": "https://www.business-standard.com/markets/news/axis-bank-itc-among-3-stocks-with-bullish-chart-set-up-says-hitesh-rathi-126121400220_1.html",
-   "src": "business-standard.com",
-   "stocks": [
-    "AXISBANK",
-    "ITC"
-   ],
-   "pub": "Mon, 14 Dec 2026 10:13:28"
-  },
-  {
-   "title": "Sun Pharma rises 3% on Organon acquisition; Nomura sees move as positive",
-   "link": "https://www.business-standard.com/markets/news/sun-pharma-rises-3-on-organon-acquisition-nomura-sees-move-as-positive-126121400200_1.html",
-   "src": "business-standard.com",
-   "stocks": [
-    "SUNPHARMA"
-   ],
-   "pub": "Mon, 14 Dec 2026 09:58:58"
-  },
-  {
-   "title": "Stocks to watch: Sun Pharma, BHEL, NTPC Green Energy, Maruti & Black Box",
-   "link": "https://www.business-standard.com/markets/news/stocks-to-watch-december-14-sun-pharma-bhel-ntpc-green-energy-maruti-black-box-126121400094_1.html",
-   "src": "business-standard.com",
-   "stocks": [
-    "MARUTI",
     "SUNPHARMA",
-    "NTPC"
+    "EICHERMOT",
+    "HDFCLIFE"
    ],
-   "pub": "Mon, 14 Dec 2026 07:58:16"
+   "pub": "Tue, 15 Dec 2026 17:32:12"
   },
   {
-   "title": "BSE, Navin Fluorine International shares: Top 2 stocks to buy on 15 Dec; check expected returns, stop loss, target price",
-   "link": "https://www.livemint.com/market/stock-market-news/bse-navin-fluorine-international-shares-top-2-stocks-to-buy-on-15-dec-check-expected-returns-stop-loss-target-price-11797246434216.html",
+   "title": "PSU dividend king: ONGC, BPCL, Indian Oil or Chennai Petro: Who pays more and raises dividends consistently?",
+   "link": "https://www.livemint.com/market/stock-market-news/psu-dividend-king-ongc-bpcl-indian-oil-or-chennai-petro-which-oil-gas-psu-pays-most-keeps-raising-dividend-11797335261081.html",
    "src": "livemint.com",
    "stocks": [
-    "BSE"
-   ],
-   "pub": "Mon, 14 Dec 2026 17:25:21"
-  },
-  {
-   "title": "InterGlobe Aviation shares edge lower as Microsoft Azure outage triggers mass IndiGo flight cancellations",
-   "link": "https://www.livemint.com/market/stock-market-news/interglobe-aviation-shares-edge-lower-as-microsoft-azure-outage-triggers-mass-indigo-flight-cancellations-11797242136488.html",
-   "src": "livemint.com",
-   "stocks": [
-    "INDIGO"
-   ],
-   "pub": "Mon, 14 Dec 2026 16:08:49"
-  },
-  {
-   "title": "Best stocks to buy for 2027: SBI, ITC Hotels, HCL Tech, Garden Reach, 5 more for up to 27% returns; check targets | List",
-   "link": "https://www.livemint.com/market/stock-market-news/best-stocks-to-buy-for-2027-sbi-itc-hotels-hcl-tech-garden-reach-5-more-for-up-to-27-returns-check-targets-list-11797244197319.html",
-   "src": "livemint.com",
-   "stocks": [
-    "SBIN",
-    "HCLTECH",
-    "ITC"
-   ],
-   "pub": "Mon, 14 Dec 2026 16:07:46"
-  },
-  {
-   "title": "BPCL, HPCL, ONGC to Asian Paints: Crude oil price below $90; impact on Indian stocks, sectors, outlook | What lies ahead",
-   "link": "https://www.livemint.com/market/commodities/bpcl-hpcl-ongc-to-asian-paints-crude-oil-price-below-90-impact-on-indian-stocks-sectors-outlook-what-lies-ahead-11797241013183.html",
-   "src": "livemint.com",
-   "stocks": [
-    "ASIANPAINT",
     "ONGC"
    ],
-   "pub": "Mon, 14 Dec 2026 15:27:32"
+   "pub": "Tue, 15 Dec 2026 17:23:03"
   },
   {
-   "title": "Analysts turn bullish on Anthropic shares after IPO, set target price up to $175",
-   "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/analysts-turn-bullish-on-anthropic-shares-after-ipo-set-target-price-up-to-175/slideshow/136733721.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [],
-   "pub": "Mon, 14 Dec 2026 21:07:55"
+   "title": "Tata Steel, SAIL, Jindal Steel, JSW Steel: Kotak's top stocks to buy from metal sector for 30% returns with target price",
+   "link": "https://www.livemint.com/market/stock-market-news/tata-steel-sail-jindal-steel-jsw-steel-kotaks-top-stocks-to-buy-from-metal-sector-for-30-returns-with-target-price-11797330340219.html",
+   "src": "livemint.com",
+   "stocks": [
+    "KOTAKBANK",
+    "TATASTEEL",
+    "JSWSTEEL"
+   ],
+   "pub": "Tue, 15 Dec 2026 16:09:45"
   },
   {
-   "title": "Why US stocks are rising today? AI stocks, chipmakers lead Wall Street rebound",
-   "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-today-us-stocks-open-muted-as-ai-sector-seesaws-after-losses/articleshow/136732099.cms",
+   "title": "JP Morgan, Jefferies cut S&P 500 targets as AI risks and Fed uncertainty cloud outlook",
+   "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/j-p-morgan-jefferies-cut-sp-500-targets-as-ai-risks-and-fed-uncertainty-cloud-outlook/articleshow/136767535.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [],
-   "pub": "Mon, 14 Dec 2026 20:09:52"
+   "pub": "Tue, 15 Dec 2026 23:07:25"
   },
   {
-   "title": "US Stock Market Live: US stocks fall ahead of Oracle results as dollar strengthens",
-   "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-nvidia-broadcom-micron-marvell-technology-coreweave-anthopic-tesla-rhythm-pharmaceuticals-astrazeneca-ai-stocks-producer-inflation-retail-sales-federal-reserve-interest-rate-treasury-yield-earnings-news-14th-december-2026/liveblog/136729745.cms",
+   "title": "Sebi demands Rs 10.3 cr from Avadhut Sathe, academy over unregistered advisory services",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-demands-rs-10-3-cr-from-avadhut-sathe-academy-over-unregistered-advisory-services/articleshow/136763214.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [],
-   "pub": "Mon, 14 Dec 2026 18:38:43"
+   "pub": "Tue, 15 Dec 2026 20:21:50"
   },
   {
-   "title": "Extending equity market hours not a priority for Sebi, focus on improving liquidity:Sources",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/extending-equity-market-hours-not-a-priority-for-sebi-focus-on-improving-liquiditysources/articleshow/136729151.cms",
+   "title": "US stocks waver as Oracle rally offsets losses in financial and healthcare shares",
+   "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-higher-as-oracle-results-rekindle-ai-trade/articleshow/136762815.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [],
-   "pub": "Mon, 14 Dec 2026 18:25:07"
+   "pub": "Tue, 15 Dec 2026 20:07:53"
   },
   {
-   "title": "Sebi weighs rules for pre-IPO trading platform to ensure they don't become substitute for listing",
-   "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-weighs-rules-for-pre-ipo-trading-platform-to-ensure-they-dont-become-substitute-for-listing/articleshow/136729115.cms",
+   "title": "Sebi proposes uniform dormancy rules for demat, trading accounts",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-uniform-dormancy-rules-for-demat-trading-accounts/articleshow/136760758.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [],
-   "pub": "Mon, 14 Dec 2026 18:23:15"
+   "pub": "Tue, 15 Dec 2026 18:59:01"
   },
   {
-   "title": "India bonds gain as inflation print undershoots forecasts",
-   "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-gain-as-inflation-print-undershoots-forecasts/articleshow/136728933.cms",
+   "title": "US Stock Market Highlights: Dow falls over 700 pts as energy shares slide, Oracle rally fails to lift tech sentiment",
+   "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-oracle-nvidia-tesla-microsoft-alphabet-cloudflare-mic-ron-broadcom-ai-stocks-earnings-treasury-yields-federal-reserve-inflation-news-15th-december-2026/liveblog/136760477.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [],
-   "pub": "Mon, 14 Dec 2026 18:21:19"
+   "pub": "Tue, 15 Dec 2026 18:40:39"
   },
   {
-   "title": "India-Canada $50 Billion Trade Deal: Which Stocks Stand to Gain the Most?",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/india-canada-50-billion-trade-deal-which-stocks-stand-to-gain-the-most/videoshow/136728288.cms",
+   "title": "Fed Rate Hike Casts a Shadow on Commodities: What It Means for commodities in 2027",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/fed-rate-hike-casts-a-shadow-on-commodities-what-it-means-for-commodities-in-2027/articleshow/136759615.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [],
-   "pub": "Mon, 14 Dec 2026 17:55:01"
+   "pub": "Tue, 15 Dec 2026 18:25:07"
   },
   {
-   "title": "PI Industries among 13 stocks that hit 52-week low and slipped up to 22% in a month",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/pi-industries-among-13-stocks-that-hit-52-week-low-and-slipped-up-to-22-in-a-month/slideshow/136728836.cms",
+   "title": "BlackRock fund to invest additional $162.7 million in India's Aditya Birla Renewables",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/blackrock-fund-to-invest-additional-162-7-million-in-indias-aditya-birla-renewables/articleshow/136759136.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [],
-   "pub": "Mon, 14 Dec 2026 17:38:13"
+   "pub": "Tue, 15 Dec 2026 18:05:18"
   },
   {
-   "title": "Bharat Forge, Eternal among the latest stock holdings of Government of Singapore. Check the full list",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/bharat-forge-eternal-among-the-latest-stock-holdings-of-government-of-singapore-check-the-full-list/slideshow/136727675.cms",
+   "title": "India 10-year bond yield at 3-week low on lower oil prices, steady Treasury yields",
+   "link": "https://economictimes.indiatimes.com/markets/bonds/india-10-year-bond-yield-at-3-week-low-on-lower-oil-prices-steady-treasury-yields/articleshow/136759062.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [],
-   "pub": "Mon, 14 Dec 2026 17:31:26"
+   "pub": "Tue, 15 Dec 2026 18:02:19"
   },
   {
-   "title": "Gold outlook 2027: Can the yellow metal bounce back after a disappointing 2026?",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/gold-outlook-2027-can-the-yellow-metal-bounce-back-after-a-disappointing-2026-/slideshow/136725843.cms",
+   "title": "Where is Sunil Singhania betting? Adroit Industries, Caliber Mining and other key holdings",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/where-is-sunil-singhania-betting-adroit-industries-caliber-mining-and-other-key-holdings/slideshow/136759024.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [],
-   "pub": "Mon, 14 Dec 2026 16:33:24"
+   "pub": "Tue, 15 Dec 2026 17:50:43"
   },
   {
-   "title": "India rupee hits two-week high as inflows blunt upbeat dollar",
-   "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/india-rupee-hits-two-week-high-as-inflows-blunt-upbeat-dollar/articleshow/136724407.cms",
+   "title": "Svatantra Microfin's Rs 2,115 crore IPO opens on December 16. 7 key things to know",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/svatantra-microfins-rs-2115-crore-ipo-opens-on-december-16-7-key-things-to-know/slideshow/136758019.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [],
-   "pub": "Mon, 14 Dec 2026 15:57:27"
+   "pub": "Tue, 15 Dec 2026 17:22:16"
   },
   {
-   "title": "Rupee steady; Goldman sees appeal as hedge against global growth worries",
-   "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-steady-goldman-sees-appeal-as-hedge-against-global-growth-worries/articleshow/136720899.cms",
+   "title": "Patanjali Foods among 5 stocks that hit 52-week lows and slipped up to 22% in a month",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-among-5-stocks-that-hit-52-week-lows-and-slipped-up-to-22-in-a-month/slideshow/136756806.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [],
-   "pub": "Mon, 14 Dec 2026 13:57:31"
+   "pub": "Tue, 15 Dec 2026 16:55:19"
   },
   {
-   "title": "India bonds tread water as market awaits CPI data",
-   "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-tread-water-as-market-awaits-cpi-data/articleshow/136720944.cms",
+   "title": "Rupee ticks up as inflows, US trade deal solidify appreciation tilt",
+   "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-ticks-up-as-inflows-us-trade-deal-solidify-appreciation-tilt/articleshow/136755626.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [],
-   "pub": "Mon, 14 Dec 2026 13:56:46"
+   "pub": "Tue, 15 Dec 2026 16:27:03"
   },
   {
-   "title": "Sebi to drop additional disclosure rules for foreign investors next week: Report",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-to-drop-additional-disclosure-rules-for-foreign-investors-next-week-report/articleshow/136720838.cms",
+   "title": "Pernod Ricard India likely to file papers for $1 billion IPO in December",
+   "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/pernod-ricard-india-likely-to-file-papers-for-1-billion-ipo-in-december/articleshow/136752356.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [],
-   "pub": "Mon, 14 Dec 2026 13:52:40"
+   "pub": "Tue, 15 Dec 2026 14:29:37"
   },
   {
-   "title": "Sagar Defence likely to launch nearly Rs 3,400 crore IPO next week",
-   "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/sagar-defence-likely-to-launch-nearly-rs-3400-crore-ipo-next-week/articleshow/136719168.cms",
+   "title": "10 fastest wealth creating smallcap multibagger stocks that delivered up to 99% return CAGR in 5 years. Do you own any?",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/10-fastest-wealth-creating-smallcap-multibagger-stocks-that-delivered-up-to-99-return-cagr-in-5-years-do-you-own-any/slideshow/136751540.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [],
-   "pub": "Mon, 14 Dec 2026 13:04:38"
+   "pub": "Tue, 15 Dec 2026 13:18:18"
   },
   {
-   "title": "Alphabet vs Meta: Which AI stock is a better buy for 2027?",
-   "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/alphabet-vs-meta-which-ai-stock-is-a-better-buy-for-2027/slideshow/136718697.cms",
+   "title": "India-US trade deal winners? 6 sectors, 50 listed companies that could become big beneficiaries",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/india-us-trade-deal-winners-6-sectors-50-listed-companies-that-could-become-big-beneficiaries/slideshow/136749276.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [],
-   "pub": "Mon, 14 Dec 2026 12:31:02"
+   "pub": "Tue, 15 Dec 2026 12:04:01"
   },
   {
-   "title": "AI trade, inflation and central bank decisions: 5 global market themes to watch this week",
-   "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/ai-trade-inflation-and-central-bank-decisions-5-global-market-themes-to-watch-this-week/slideshow/136722143.cms",
+   "title": "Nifty 50 beaters! These 5 large-cap stocks have stayed ahead across 1, 3 and 6 months. Are they in your portfolio?",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/nifty-50-beaters-these-5-large-cap-stocks-have-stayed-ahead-across-1-3-and-6-months-are-they-in-your-portfolio/slideshow/136748248.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [],
-   "pub": "Mon, 14 Dec 2026 11:20:04"
+   "pub": "Tue, 15 Dec 2026 11:30:17"
   },
   {
-   "title": "12 IPOs to track this week. Check price bands, issue sizes before subscription",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/12-ipos-to-track-this-week-check-price-bands-issue-sizes-before-subscription/slideshow/136716531.cms",
+   "title": "Can Oracle's AI boom sustain its strong revenue growth?",
+   "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/can-oracles-ai-boom-sustain-its-strong-revenue-growth/slideshow/136747841.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [],
-   "pub": "Mon, 14 Dec 2026 10:47:19"
+   "pub": "Tue, 15 Dec 2026 11:15:40"
   },
   {
-   "title": "OYO IPO Day 2 Live Updates: OYO IPO gets subscribed over 80% on day 2; retail quota fully booked. Should you apply?",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/oyo-ipo-live-updates-oravel-stays-prism-oyo-ipo-subscription-price-band-listing-date-etmarkets-latest-news/liveblog/136715386.cms",
+   "title": "Will fresh engine troubles derail Boeing's stock recovery?",
+   "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/will-fresh-engine-troubles-derail-boeings-stock-recovery/slideshow/136747640.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [],
-   "pub": "Mon, 14 Dec 2026 09:56:04"
+   "pub": "Tue, 15 Dec 2026 11:05:39"
   },
   {
-   "title": "JSW Energy among 5 stocks closing above VWAP",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/jsw-energy-among-5-stocks-closing-above-vwap/slideshow/136715203.cms",
+   "title": "Looking to buy? These 5 JM Financial stock picks may deserve a spot in your portfolio",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/looking-to-buy-these-5-jm-financial-stock-picks-may-deserve-a-spot-in-your-portfolio/slideshow/136747724.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [],
-   "pub": "Mon, 14 Dec 2026 09:23:40"
+   "pub": "Tue, 15 Dec 2026 10:46:32"
   },
   {
-   "title": "Apollo Tyres among 4 stocks showing White Marubozu Pattern",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/apollo-tyres-among-4-stocks-showing-white-marubozu-pattern/slideshow/136715028.cms",
+   "title": "Indian benchmark bond yield drops to 3-week low on easing oil, Treasury yields",
+   "link": "https://economictimes.indiatimes.com/markets/bonds/indian-benchmark-bond-yield-drops-to-3-week-low-on-easing-oil-treasury-yields/articleshow/136746786.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [],
-   "pub": "Mon, 14 Dec 2026 09:12:54"
+   "pub": "Tue, 15 Dec 2026 10:32:18"
   },
   {
-   "title": "TVS Motor Company among 3 stocks showing RSI Trending Up",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/tvs-motor-company-among-3-stocks-showing-rsi-trending-up/slideshow/136714816.cms",
+   "title": "iValue to TAC Infosec: 7 cybersecurity stocks to track in 2027 as AI threats fuel up to 58% rally",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/ivalue-to-tac-infosec-7-cybersecurity-stocks-to-track-in-2027-as-ai-threats-fuel-up-to-58-rally/slideshow/136746288.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [],
-   "pub": "Mon, 14 Dec 2026 09:04:00"
+   "pub": "Tue, 15 Dec 2026 09:46:23"
   },
   {
-   "title": "India rate swaps signal traders see end to RBI\u2019s hiking cycle",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/india-rate-swaps-signal-traders-see-end-to-rbis-hiking-cycle/articleshow/136714051.cms",
+   "title": "Central Bank of India among 3 stocks close crossing below VWAP",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/central-bank-of-india-among-3-stocks-close-crossing-below-vwap/slideshow/136745812.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [],
-   "pub": "Mon, 14 Dec 2026 08:29:18"
+   "pub": "Tue, 15 Dec 2026 09:18:28"
   },
   {
-   "title": "Positive Breakout: These 5 stocks closed above their 200-DMAs",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-these-5-stocks-closed-above-their-200-dmas/slideshow/136714332.cms",
+   "title": "Rupee rises 0.18% to 92.01 per dollar, hits two-week high as US-India trade deal lifts sentiment",
+   "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-climbs-to-two-week-high-on-us-india-trade-deal-boost/articleshow/136745695.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [],
-   "pub": "Mon, 14 Dec 2026 08:21:11"
+   "pub": "Tue, 15 Dec 2026 09:14:51"
   },
   {
-   "title": "Dollar firms as traders await slew of key central bank decisions",
-   "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions/articleshow/136713597.cms",
+   "title": "Tata Communications among 4 stocks showing RSI trending up",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/tata-communications-among-4-stocks-showing-rsi-trending-up/slideshow/136745686.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [],
-   "pub": "Mon, 14 Dec 2026 07:41:17"
+   "pub": "Tue, 15 Dec 2026 09:09:29"
   },
   {
-   "title": "Gold rebounds from one-week low, Fed rate outlook in spotlight",
-   "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-rebounds-from-one-week-low-fed-rate-outlook-in-spotlight/articleshow/136713545.cms",
+   "title": "Negative Breakout: These 7 stocks closed below their 200-DMAs",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-7-stocks-closed-below-their-200-dmas/slideshow/136745171.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [],
-   "pub": "Mon, 14 Dec 2026 07:36:40"
+   "pub": "Tue, 15 Dec 2026 08:27:47"
   },
   {
-   "title": "Wall Street banks see more gains ahead for emerging-market bonds",
-   "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-banks-see-more-gains-ahead-for-emerging-market-bonds/articleshow/136713382.cms",
+   "title": "Oil slips on surplus concerns, even as Saudi Arabia cuts output",
+   "link": "https://economictimes.indiatimes.com/markets/commodities/news/oil-slips-on-surplus-concerns-even-as-saudi-arabia-cuts-output/articleshow/136744395.cms",
    "src": "economictimes.indiatimes.com",
    "stocks": [],
-   "pub": "Mon, 14 Dec 2026 07:29:47"
+   "pub": "Tue, 15 Dec 2026 07:34:11"
+  },
+  {
+   "title": "Dollar at one-year high; pressure ahead from central bank rate moves",
+   "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-at-one-year-high-pressure-ahead-from-central-bank-rate-moves/articleshow/136744381.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [],
+   "pub": "Tue, 15 Dec 2026 07:32:11"
+  },
+  {
+   "title": "Gold muted as rate-hike bets weigh; US inflation report in focus",
+   "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-muted-as-rate-hike-bets-weigh-us-inflation-report-in-focus/articleshow/136744316.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [],
+   "pub": "Tue, 15 Dec 2026 07:30:59"
+  },
+  {
+   "title": "Global Market Today: Asian stocks edge lower on AI jitters, bonds climb",
+   "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-edge-lower-on-ai-jitters-bonds-climb/articleshow/136743608.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [],
+   "pub": "Tue, 15 Dec 2026 06:19:30"
   }
  ],
- "news_time": "15-Dec-2026 00:52 IST"
+ "news_time": "16-Dec-2026 04:41 IST"
 }
