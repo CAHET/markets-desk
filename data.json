@@ -1,21 +1,20 @@
 {
  "index": {
-  "date": "2026-12-15",
-  "nifty": 25900.6,
-  "ema200": 24305.8,
-  "rsi10": 60.0,
-  "rsi3": 53.5,
+  "date": "2026-12-17",
+  "nifty": 25643.1,
+  "ema200": 24332.5,
+  "rsi10": 50.7,
+  "rsi3": 20.6,
   "trend_up": true,
   "vix": 14.2,
-  "vix_med20": 15.5,
-  "banknifty": 64081.8,
+  "vix_med20": 15.2,
+  "banknifty": 63581.4,
   "nifty_chg": -0.1,
   "s04_entry": false,
   "s04_near": false,
-  "s04_exit_zone": true,
-  "distribution_days_25": 1
+  "s04_exit_zone": true
  },
- "updated": "17-Dec-2026 01:03 IST",
+ "updated": "17-Dec-2026 15:24 IST",
  "stocks": [
   {
    "sym": "ADANIENT",
@@ -1176,6 +1175,33 @@
  },
  "news": [
   {
+   "title": "Rs 1.17 lakh crore wipeout! TCS, Adani Green, among top 10 biggest wealth eroders in 5 years",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/rs-1-17-lakh-crore-wipeout-tcs-adani-green-among-top-10-biggest-wealth-eroders-in-5-years/slideshow/136809731.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [
+    "TCS"
+   ],
+   "pub": "Thu, 17 Dec 2026 10:09:31"
+  },
+  {
+   "title": "Nestle India among 5 stocks showing RSI Trending Up",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/nestle-india-among-5-stocks-showing-rsi-trending-up/slideshow/136808965.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [
+    "NESTLEIND"
+   ],
+   "pub": "Thu, 17 Dec 2026 09:30:16"
+  },
+  {
+   "title": "From HDFC Bank to Groww: Jefferies bets on these 10 stocks for 2027",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/from-hdfc-bank-to-groww-jefferies-bets-on-these-10-stocks-for-2027/slideshow/136808495.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [
+    "HDFCBANK"
+   ],
+   "pub": "Thu, 17 Dec 2026 09:06:10"
+  },
+  {
    "title": "Mahindra Lifespace leases 41-acre Chennai land parcel to Princeton Digital Group",
    "link": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/mahindra-lifespace-leases-41-acre-chennai-land-parcel-to-princeton-digital-group/articleshow/136792276.cms",
    "src": "economictimes.indiatimes.com",
@@ -1241,72 +1267,210 @@
    "pub": "Tue, 23 Apr 2024 06:15:49"
   },
   {
-   "title": "Stocks to buy tomorrow: Lupin, HAL, Groww, Bajaj Auto; check price targets",
-   "link": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-tomorrow-lupin-hal-groww-bajaj-auto-check-price-targets-11797428731089.html",
-   "src": "livemint.com",
+   "title": "SBI, BOB, BOI: Is the rally in PSU Banks over? Here's what analysts say",
+   "link": "https://www.business-standard.com/markets/news/sbi-bob-boi-maha-bank-is-the-rally-in-psu-bank-stocks-over-here-s-what-analysts-say-126121700300_1.html",
+   "src": "business-standard.com",
    "stocks": [
-    "BAJAJ-AUTO"
+    "SBIN"
    ],
-   "pub": "Wed, 16 Dec 2026 19:22:05"
+   "pub": "Thu, 17 Dec 2026 11:27:33"
   },
   {
-   "title": "HDFC Bank, SBI emerge as top mutual fund value gainers in November; Bajaj Auto, ONGC lag | Check full list",
-   "link": "https://www.livemint.com/market/stock-market-news/hdfc-bank-sbi-emerge-as-top-mutual-fund-value-gainers-in-november-bajaj-auto-ongc-lag-check-full-list-11797415544442.html",
+   "title": "ONGC, Jio Platforms, Kaynes, JSW Dulux: 25 BSE 500 stocks hit 52-week lows",
+   "link": "https://www.business-standard.com/markets/news/ongc-jio-platforms-kaynes-jsw-dulux-25-bse-500-stocks-hit-52-week-lows-on-wednesday-126121600631_1.html",
+   "src": "business-standard.com",
+   "stocks": [
+    "ONGC",
+    "BSE"
+   ],
+   "pub": "Wed, 16 Dec 2026 14:47:23"
+  },
+  {
+   "title": "Sun Pharma market cap nears \u20b95 trillion; stock hits new high, gains 2%",
+   "link": "https://www.business-standard.com/markets/news/sun-pharma-market-cap-nears-5-trillion-stock-hits-new-high-gains-2-126121600455_1.html",
+   "src": "business-standard.com",
+   "stocks": [
+    "SUNPHARMA"
+   ],
+   "pub": "Wed, 16 Dec 2026 12:43:57"
+  },
+  {
+   "title": "Dividend jackpot: Who paid the biggest dividends in 2026? TCS, HDFC Bank, ITC, Infosys or ONGC? Top 7 companies ranked",
+   "link": "https://www.livemint.com/market/stock-market-news/dividend-jackpot-who-paid-the-biggest-dividends-in-2026-tcs-hdfc-bank-itc-infosys-or-ongc-top-7-companies-ranked-11797497394750.html",
    "src": "livemint.com",
    "stocks": [
     "HDFCBANK",
-    "SBIN",
-    "BAJAJ-AUTO",
+    "INFY",
+    "TCS",
+    "ITC",
     "ONGC"
    ],
-   "pub": "Wed, 16 Dec 2026 16:29:46"
+   "pub": "Thu, 17 Dec 2026 15:12:07"
   },
   {
-   "title": "Tata Motors PV shares in focus as company to invest  \u20b94,000 crore in new plant; stock down 30% in 2026",
-   "link": "https://www.livemint.com/market/tata-motors-pv-shares-in-focus-as-company-to-invest-rs-4-000-crore-in-new-plant-stock-down-30-in-2026-11797416100664.html",
+   "title": "Reliance Industries stock falls 10% in a month; Will Venezuela oil deal revive investor interest? Buy?",
+   "link": "https://www.livemint.com/market/stock-market-news/reliance-industries-stock-falls-10-in-a-month-will-venezuela-oil-deal-revive-investor-interest-buy-11797495643465.html",
    "src": "livemint.com",
    "stocks": [
-    "TMPV"
+    "RELIANCE"
    ],
-   "pub": "Wed, 16 Dec 2026 16:07:49"
+   "pub": "Thu, 17 Dec 2026 15:09:23"
   },
   {
-   "title": "Auto stocks: Buy, hold or sell? Kotak revises targets for TVS Motor, Hero MotoCorp and Bajaj Auto; what lies ahead now?",
-   "link": "https://www.livemint.com/market/stock-market-news/auto-stocks-buy-hold-or-sell-kotak-revises-targets-for-tvs-motor-hero-motocorp-and-bajaj-auto-what-lies-ahead-now-11797409212085.html",
+   "title": "Stocks to buy for short term: Nestle, Prestige, Star Health - Kotak Neo suggests 3 shares | Check targets, stop loss",
+   "link": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-for-short-term-nestle-prestige-star-health-kotak-neo-suggests-3-shares-check-targets-stop-loss-11797495261179.html",
    "src": "livemint.com",
    "stocks": [
     "KOTAKBANK",
-    "BAJAJ-AUTO"
+    "NESTLEIND"
    ],
-   "pub": "Wed, 16 Dec 2026 15:19:38"
+   "pub": "Thu, 17 Dec 2026 14:28:06"
   },
   {
-   "title": "India's gold imports fall 40% to $25 billion since May but unofficial imports rising \u2014 Kotak explains why with 2 reasons",
-   "link": "https://www.livemint.com/market/stock-market-news/indias-gold-imports-fall-40-to-25-billion-since-may-but-unofficial-imports-rising-kotak-explains-why-with-2-reasons-11797401318975.html",
+   "title": "HDFC Bank, Airtel, Eternal, Groww, Adani Energy and more: Jefferies reveals top 10 stock picks for 2027; check full list",
+   "link": "https://www.livemint.com/market/stock-market-news/hdfc-bank-airtel-eternal-groww-adani-energy-and-more-jefferies-reveals-top-10-stock-picks-for-2027-check-full-list-11797486230319.html",
    "src": "livemint.com",
    "stocks": [
-    "KOTAKBANK"
+    "HDFCBANK",
+    "BHARTIARTL"
    ],
-   "pub": "Wed, 16 Dec 2026 12:21:13"
+   "pub": "Thu, 17 Dec 2026 11:25:50"
   },
   {
-   "title": "Why are steel stocks gaining in a weak market? Jindal Steel, JSW Steel, Tata Steel rise up to 2% - Should you buy?",
-   "link": "https://www.livemint.com/market/stock-market-news/why-are-steel-stocks-gaining-in-a-weak-market-jindal-steel-jsw-steel-tata-steel-rise-up-to-2-should-you-buy-11797401270985.html",
+   "title": "Infosys, TCS, LTM shares: Why are IT stocks falling? 3 reasons behind Nifty IT's 8% sell-off in 6 sessions; Explained",
+   "link": "https://www.livemint.com/market/stock-market-news/infosys-tcs-ltm-shares-why-are-it-stocks-falling-3-reasons-behind-nifty-its-8-sell-off-in-6-sessions-explained-11797480178307.html",
    "src": "livemint.com",
    "stocks": [
-    "TATASTEEL",
-    "JSWSTEEL"
+    "INFY",
+    "TCS"
    ],
-   "pub": "Wed, 16 Dec 2026 11:44:56"
+   "pub": "Thu, 17 Dec 2026 09:42:01"
   },
   {
-   "title": "UltraTech\u2019s capacity expansion threatens to delay cement price recovery",
-   "link": "https://www.livemint.com/market/mark-to-market/ultratech-capacity-expansion-threatens-to-delay-cement-price-recovery-11797396357671.html",
-   "src": "livemint.com",
-   "stocks": [
-    "ULTRACEMCO"
-   ],
-   "pub": "Wed, 16 Dec 2026 11:09:08"
+   "title": "SanDisk stock jumps 12%: What's driving the rally and where could shares be headed next?",
+   "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sandisk-stock-jumps-12-whats-driving-the-rally-and-where-could-shares-be-headed-next/slideshow/136812295.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [],
+   "pub": "Thu, 17 Dec 2026 12:07:09"
+  },
+  {
+   "title": "India bonds slip as Brent surges 5.5% in two sessions, fans inflation worries",
+   "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-brent-surges-5-5-in-two-sessions-fans-inflation-worries/articleshow/136810686.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [],
+   "pub": "Thu, 17 Dec 2026 11:17:44"
+  },
+  {
+   "title": "Rupee falls 28 paise to 92.41 against US dollar in early trade",
+   "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-28-paise-to-92-41-against-us-dollar-in-early-trade/articleshow/136810638.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [],
+   "pub": "Thu, 17 Dec 2026 11:15:17"
+  },
+  {
+   "title": "Micron stock surges on expanded Apple deal ahead of earnings",
+   "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/micron-stock-surges-on-expanded-apple-deal-ahead-of-earnings/slideshow/136809862.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [],
+   "pub": "Thu, 17 Dec 2026 10:24:55"
+  },
+  {
+   "title": "How crypto markets evolved between 2025 and 2026",
+   "link": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/how-crypto-markets-evolved-between-2025-and-2026/articleshow/136809231.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [],
+   "pub": "Thu, 17 Dec 2026 09:55:06"
+  },
+  {
+   "title": "Laurus Labs among 5 stocks close crossing below VWAP",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/laurus-labs-among-5-stocks-close-crossing-below-vwap/slideshow/136808911.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [],
+   "pub": "Thu, 17 Dec 2026 09:27:50"
+  },
+  {
+   "title": "Negative Breakout: These 6 stocks closed below their 200-DMAs",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-6-stocks-closed-below-their-200-dmas/slideshow/136807926.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [],
+   "pub": "Thu, 17 Dec 2026 08:35:52"
+  },
+  {
+   "title": "India tech stocks\u2019 lead over Asian peers faces Accenture earnings test",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/india-tech-stocks-lead-over-asian-peers-faces-accenture-earnings-test/articleshow/136807592.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [],
+   "pub": "Thu, 17 Dec 2026 08:26:03"
+  },
+  {
+   "title": "Anthropic eyes $17 billion debt for Nvidia chips",
+   "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/anthropic-eyes-17-billion-debt-for-nvidia-chips/articleshow/136807497.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [],
+   "pub": "Thu, 17 Dec 2026 08:17:25"
+  },
+  {
+   "title": "AI bubble, hyperscaler credit risks top market concerns; 56% expect capex cuts: BofA",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/ai-bubble-hyperscaler-credit-risks-top-market-concerns-56-expect-capex-cuts-bofa/articleshow/136807152.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [],
+   "pub": "Thu, 17 Dec 2026 07:59:30"
+  },
+  {
+   "title": "Dollar holds near 21-month high as focus turns to ECB, BoE meetings",
+   "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-holds-near-21-month-high-as-focus-turns-to-ecb-boe-meetings/articleshow/136807055.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [],
+   "pub": "Thu, 17 Dec 2026 07:51:57"
+  },
+  {
+   "title": "Oil prices rise as Middle East tanker attacks revive supply concerns",
+   "link": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-rise-as-middle-east-tanker-attacks-revive-supply-concerns/articleshow/136806816.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [],
+   "pub": "Thu, 17 Dec 2026 07:33:15"
+  },
+  {
+   "title": "Gold holds steady as markets assess Fed rate outlook",
+   "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-steady-as-markets-assess-fed-rate-outlook/articleshow/136806777.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [],
+   "pub": "Thu, 17 Dec 2026 07:31:09"
+  },
+  {
+   "title": "Stock Market Live Updates: Sensex trades flat, Nifty below 25,650; tech stocks dip",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-jio-hindalco-share-price-17-december-2026/liveblog/136806568.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [],
+   "pub": "Thu, 17 Dec 2026 07:02:40"
+  },
+  {
+   "title": "Global Market Today: Asian stocks rise as AI optimism builds, oil gains",
+   "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-rise-as-ai-optimism-builds-oil-gains/articleshow/136805883.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [],
+   "pub": "Thu, 17 Dec 2026 06:23:03"
+  },
+  {
+   "title": "Carlsberg India secures Rs 1,102 crore from anchor investors; Rs 3,673-crore IPO all set to open",
+   "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlsberg-india-secures-rs-1102-crore-from-anchor-investors-rs-3673-crore-ipo-all-set-to-open/articleshow/136799413.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [],
+   "pub": "Wed, 16 Dec 2026 23:09:11"
+  },
+  {
+   "title": "Market Trading Guide: Lupin, Allied Blenders among 5 stocks to buy on Thursday for strong returns",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-lupin-allied-blenders-among-5-stocks-to-buy-on-thursday-for-strong-returns/slideshow/136797122.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [],
+   "pub": "Wed, 16 Dec 2026 21:31:21"
+  },
+  {
+   "title": "S&P 500, Nasdaq rise as chip stocks rebound, Micron jumps 6% on Apple deal",
+   "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-higher-open-as-ai-sector-recovers/articleshow/136795417.cms",
+   "src": "economictimes.indiatimes.com",
+   "stocks": [],
+   "pub": "Wed, 16 Dec 2026 20:33:12"
   },
   {
    "title": "European luxury stocks hit four-year lows as 2027 recovery hopes fade",
@@ -1335,161 +1499,7 @@
    "src": "economictimes.indiatimes.com",
    "stocks": [],
    "pub": "Wed, 16 Dec 2026 18:54:33"
-  },
-  {
-   "title": "InCred Holdings shares bounce back after tepid debut; end 8.5 pc higher",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/incred-holdings-shares-bounce-back-after-tepid-debut-end-8-5-pc-higher/articleshow/136792336.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [],
-   "pub": "Wed, 16 Dec 2026 18:51:47"
-  },
-  {
-   "title": "Nexus Select Trust acquires City Centre Mall in Patna from Ambuja Neotia Group for Rs 975 cr",
-   "link": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/nexus-select-trust-acquires-city-centre-mall-in-patna-from-ambuja-neotia-group-for-rs-975-cr/articleshow/136792165.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [],
-   "pub": "Wed, 16 Dec 2026 18:43:16"
-  },
-  {
-   "title": "Dow Jones Live Updates: US stocks rebound as AI trade recovers ahead of economic data",
-   "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-oracle-anthropic-meta-microsoft-chip-ai-golman-sachs-inflation-gold-brent-crude-oil-prices-december-16-2026/liveblog/136792000.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [],
-   "pub": "Wed, 16 Dec 2026 18:32:52"
-  },
-  {
-   "title": "Indian bonds fall, hit by higher oil prices, US yields",
-   "link": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-fall-hit-by-higher-oil-prices-us-yields/articleshow/136791620.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [],
-   "pub": "Wed, 16 Dec 2026 18:25:19"
-  },
-  {
-   "title": "Gold, silver prices tank 30% from all-time peak in 2026, but Indian gold ETFs buck the global trend. Here\u2019s why",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/gold-silver-prices-tank-30-from-all-time-peak-in-2026-but-indian-gold-etfs-buck-the-global-trend-heres-why/slideshow/136791230.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [],
-   "pub": "Wed, 16 Dec 2026 18:07:05"
-  },
-  {
-   "title": "Vishal Mega Mart among 5 stocks hitting 52-week low; slipped up to 17% in a month",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/vishal-mega-mart-among-5-stocks-hitting-52-week-low-slipped-up-to-17-in-a-month/slideshow/136790402.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [],
-   "pub": "Wed, 16 Dec 2026 17:38:47"
-  },
-  {
-   "title": "How Sebi is rewriting market rules to attract foreign investors",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/how-sebi-is-rewriting-market-rules-to-attract-foreign-investors/slideshow/136790084.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [],
-   "pub": "Wed, 16 Dec 2026 17:25:35"
-  },
-  {
-   "title": "Rupee sheds 12 paise to settle at 92.11 against US dollar",
-   "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-sheds-12-paise-to-settle-at-92-11-against-us-dollar/articleshow/136788176.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [],
-   "pub": "Wed, 16 Dec 2026 16:39:39"
-  },
-  {
-   "title": "Warren Buffett\u2019s will explained: Who gets what from legendary investor\u2019s fortune?",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/warren-buffetts-will-explained-who-gets-what-from-legendary-investors-fortune/slideshow/136788152.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [],
-   "pub": "Wed, 16 Dec 2026 16:22:01"
-  },
-  {
-   "title": "Welspun, Avalon among 7 stocks with highest US exposure. Motilal Oswal sees trade deal opportunity",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/welspun-avalon-among-7-stocks-with-highest-us-exposure-motilal-oswal-sees-trade-deal-opportunity/slideshow/136785725.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [],
-   "pub": "Wed, 16 Dec 2026 15:22:53"
-  },
-  {
-   "title": "Carlsberg India IPO: Is this beer stock worth a toast?",
-   "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlsberg-india-ipo-is-this-beer-stock-worth-a-toast/videoshow/136785118.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [],
-   "pub": "Wed, 16 Dec 2026 15:11:01"
-  },
-  {
-   "title": "Nvidia Stock Outlook 2027: Why Wall Street is turning cautious",
-   "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-stock-outlook-2027-why-wall-street-is-turning-cautious/slideshow/136779829.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [],
-   "pub": "Wed, 16 Dec 2026 11:09:52"
-  },
-  {
-   "title": "Indian bonds tiptoe as oil, US yields turn higher",
-   "link": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-tiptoe-as-oil-us-yields-turn-higher/articleshow/136778732.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [],
-   "pub": "Wed, 16 Dec 2026 11:03:26"
-  },
-  {
-   "title": "Cathie Wood buys the dip in Absci after massive stock plunge",
-   "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/cathie-wood-buys-the-dip-in-absci-after-massive-stock-plunge/slideshow/136778704.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [],
-   "pub": "Wed, 16 Dec 2026 10:53:30"
-  },
-  {
-   "title": "Rupee falls by 11 paise to 92.10 against US dollar in early trade",
-   "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-by-11-paise-to-92-10-against-us-dollar-in-early-trade/articleshow/136778000.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [],
-   "pub": "Wed, 16 Dec 2026 10:27:33"
-  },
-  {
-   "title": "Data Patterns among 5 companies to raise dividend per share for three straight years",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/data-patterns-among-5-companies-to-raise-dividend-per-share-for-three-straight-years/slideshow/136778509.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [],
-   "pub": "Wed, 16 Dec 2026 10:27:03"
-  },
-  {
-   "title": "Nifty's next bull run? ICICI Direct flags key signals for 2027",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/niftys-next-bull-run-icici-direct-flags-key-signals-for-2027/slideshow/136777331.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [],
-   "pub": "Wed, 16 Dec 2026 09:33:57"
-  },
-  {
-   "title": "Acme Solar Holdings among 5 stocks that dropped below their VWAPs",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/acme-solar-holdings-among-5-stocks-that-dropped-below-their-vwaps/slideshow/136777177.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [],
-   "pub": "Wed, 16 Dec 2026 09:28:18"
-  },
-  {
-   "title": "Jubilant FoodWorks among 6 stocks showing RSI trending up",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/jubilant-foodworks-among-6-stocks-showing-rsi-trending-up/slideshow/136777102.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [],
-   "pub": "Wed, 16 Dec 2026 09:21:39"
-  },
-  {
-   "title": "Gold, silver slide up to 2% on MCX amid rising US Fed rate hike bets: Gold Silver Prices Live Updates",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136777005.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [],
-   "pub": "Wed, 16 Dec 2026 09:12:00"
-  },
-  {
-   "title": "Negative Breakout: These 8 stocks closed below their 200-DMAs",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-8-stocks-closed-below-their-200-dmas/slideshow/136776402.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [],
-   "pub": "Wed, 16 Dec 2026 08:29:17"
-  },
-  {
-   "title": "Nvidia plunges 50% from high as Huang scrutiny lingers over firm",
-   "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-plunges-50-from-high-as-huang-scrutiny-lingers-over-firm/articleshow/136775999.cms",
-   "src": "economictimes.indiatimes.com",
-   "stocks": [],
-   "pub": "Wed, 16 Dec 2026 08:21:37"
   }
  ],
- "news_time": "16-Dec-2026 19:56 IST"
+ "news_time": "17-Dec-2026 15:24 IST"
 }
