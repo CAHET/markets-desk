@@ -1,20 +1,21 @@
 {
  "index": {
-  "date": "2026-12-21",
-  "nifty": 25562.6,
-  "ema200": 24358.7,
-  "rsi10": 47.4,
-  "rsi3": 21.7,
+  "date": "2026-12-18",
+  "nifty": 25728.6,
+  "ema200": 24346.6,
+  "rsi10": 53.6,
+  "rsi3": 43.1,
   "trend_up": true,
-  "vix": 13.6,
+  "vix": 13.4,
   "vix_med20": 15.0,
-  "banknifty": 62906.9,
-  "nifty_chg": -0.6,
+  "banknifty": 63909.6,
+  "nifty_chg": 0.3,
   "s04_entry": false,
   "s04_near": false,
-  "s04_exit_zone": true
+  "s04_exit_zone": true,
+  "distribution_days_25": 1
  },
- "updated": "21-Dec-2026 16:09 IST",
+ "updated": "22-Dec-2026 00:48 IST",
  "stocks": [
   {
    "sym": "ADANIENT",
@@ -867,7 +868,7 @@
    "lh_stop": 11601.7
   }
  ],
- "scan_time": "18-Dec-2026 21:23 IST",
+ "scan_time": "22-Dec-2026 00:48 IST",
  "signal_log": [
   {
    "date": "2026-11-25",
@@ -1031,6 +1032,16 @@
    "rsi10": 51.3,
    "entry": false,
    "stocks": [],
+   "lh": []
+  },
+  {
+   "date": "2026-12-18",
+   "nifty": 25728.6,
+   "rsi10": 53.6,
+   "entry": false,
+   "stocks": [
+    "ADANIPORTS"
+   ],
    "lh": []
   },
   {
