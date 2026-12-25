@@ -15,7 +15,7 @@
   "s04_exit_zone": false,
   "distribution_days_25": 1
  },
- "updated": "25-Dec-2026 16:08 IST",
+ "updated": "25-Dec-2026 22:14 IST",
  "stocks": [
   {
    "sym": "ADANIENT",
@@ -868,7 +868,7 @@
    "lh_stop": 11414.0
   }
  ],
- "scan_time": "24-Dec-2026 22:12 IST",
+ "scan_time": "25-Dec-2026 22:14 IST",
  "signal_log": [
   {
    "date": "2026-11-25",
@@ -1070,6 +1070,17 @@
    "rsi10": 46.1,
    "entry": false,
    "stocks": [],
+   "lh": []
+  },
+  {
+   "date": "2026-12-24",
+   "nifty": 25280.4,
+   "rsi10": 38.7,
+   "entry": false,
+   "stocks": [
+    "ADANIPORTS",
+    "INDIGO"
+   ],
    "lh": []
   },
   {
